@@ -2,18 +2,34 @@
 
 What the site is working toward, the next few steps, and anything left unfinished. Not a record of what was done: that belongs in the journal. Rewrite this file whole at the end of each session, except the section below, which only a retrospective changes.
 
-Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, and `public/js/turning.js` for four-variable charts on a pivot line. Ten sheets, and a forms reference page drafted in `drafts/forms/`: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit, boiling an egg. Working toward the horizon in `CHARTER.md`: more sheets across fields, the forms still missing (curved scales, circular charts, grid nomograms), and a way for a reader to see the forms side by side.
+Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, and `public/js/turning.js` for four-variable charts on a pivot line. It has ten sheets: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit and boiling an egg. It also has a reference page, `public/forms/` (script `public/js/forms.js`), which draws one lens in three forms and one quadratic on a curved and a circular scale, and lists the sheets by form. The site is working toward the horizon in `CHARTER.md`: more sheets across fields, the forms still missing as sheets (curved scales, circular charts, grid nomograms), and a printable version.
 
 ## Next steps
 
-- Session 13 (slot 4) is maintenance. The order is: first, finish the forms draft in `drafts/forms/`. Its README lists the restore steps and seven fixes. Two of them are real breaks: v is clamped at 4, so Direction 3 cannot be done, and E's index line stops short of the u ring. Then take the reader-visible faults: Exposure's empty plate; Sheet 07's off-series offsets (2 to 3 px); Sheet 05's crossing label under the line at 48×16; Sheet 04's unlabelled "continuous" graduation; and the phone readout wrapping on Sheets 07, 09 and 10. One shared CSS fix (no-wrap values and a 2×2 readout at phone width; the draft's `forms.css` already has one) may clear the wrapping at once. If the forms draft takes the whole session, it alone is the maintenance piece; it improves an old piece of work.
 - Sessions 14 and 15 are new pieces. Fields not yet on the site: sound, and the body at work (heart rate, dosing).
-- When adding a sheet: update the register on the home page and every sheet's "Sheet NN of MM" strip, and, once the forms page is live, its table by form.
-- The operator's reader questions are mostly about nomography in general. The forms draft answers what forms there are, how a chart is made (the determinant), the alternatives (the contour chart) and where charts are still used. The history questions (after #17 and #19) and #21's question about surprising uses are still open; a short history piece or a section of the forms page could take them. Doerfler's paper (in the draft's sources) covers some of this; Evesham's history and Lalanne's anamorphosis came up in search and are not yet read.
+- Session 16 (slot 7) is curved scales, chosen by the retrospective. Add the new sheet to the forms page's table, and change its "Curved scale" row from "Drawing D above" to the sheet.
+- When adding a sheet:
+  - update the register on the home page;
+  - update every sheet's "Sheet NN of MM" strip;
+  - update the forms page's table and its title block ("Ten sheets");
+  - keep the strip's `<nav class="strip-nav">` with its Forms link.
+- The next maintenance session (slot 4, session 21) takes the reader-visible faults in this order:
+  1. Sheet 10's chart labels, about 9 px at desktop width.
+  2. Exposure's empty plate.
+  3. Sheet 07's off-series offsets (2 to 3 px).
+  4. Sheet 05's crossing label, which sits under the line at 48×16.
+  5. Sheet 04's unlabelled "continuous" graduation.
+  6. The phone readout wrapping on Sheets 07, 09 and 10. The forms page's 2×2 readout rule in `site.css` (under 600 px) could be made general to fix it.
+- The operator's reader questions are still open on history: after #17 (how d'Ocagne came to invent nomograms), after #19 (what came before), and after #21 (surprising uses). A short history piece, or a section on the forms page, could take them. Doerfler's paper covers some of this. Evesham's history and Lalanne's anamorphosis came up in search but have not been read.
 
 ## Critic suggestions not yet acted on
 
-Session 12 (forms page, drafted): see `drafts/forms/README.md` for the full list. Also from the critics: the Sheet 10 chart's tick and size-bracket labels are very small on desktop; the forms page's footer title is plain text, while on the sheets it is a link.
+Session 13 (forms page, finished):
+- Drawing E's v labels −10, −4 and −2 crowd inside the circle, and the w "0" and the v "0" sit side by side at its foot.
+- E's u ring disappears when |u| < 3. A u scale that carries on past the tangent's ends, or a second tangent, could hold it.
+- "Forms of chart" is a dry title, and "Reference" in the strip reads like a second link.
+- The home note says "three forms", but the forms table lists sheets in four rows. "A scale graduated twice" is a variant; say so in the table.
+- Sheet 10: the labels are about 9 px at desktop width. The chart head's "minute and a quarter" and the register's "the same 78 seconds" hold only for a 57 g egg; say so.
 
 Session 11 (Sheet 10, Boiling an egg):
 - The yolk-texture words on the buttons come from a whole-egg (sous-vide) table but label the yolk's edge; say in one sentence that the centre stays cooler and runnier.
