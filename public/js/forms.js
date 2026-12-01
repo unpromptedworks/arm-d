@@ -60,8 +60,8 @@ const keyStep = (x, k) => snap(x + k * STEP);
   const yOut = (x) => bot - (bot - top) * (100 / x) / 20;
   const yMid = (f) => bot - (bot - top) * (100 / f) / 40;
   const s = el("g", { class: "scales" }, svg);
-  const outer = [5, 6, 7, 8, 10, 15, 20, 30, 60];
-  const outerMinor = [5.5, 6.5, 7.5, 9, 12, 25, 40];
+  const outer = [5, 6, 7, 8, 10, 20, 30, 60];
+  const outerMinor = [5.5, 6.5, 7.5, 9, 12, 15, 25, 40];
   for (const [x, side, name] of [[xA, -1, "Object u"], [xC, 1, "Image v"]]) {
     el("line", { x1: x, y1: top, x2: x, y2: bot, class: "axis" }, s);
     for (const d of outer) { tick(s, x, yOut(d), x + 9 * side, yOut(d)); text(s, x + 14 * side, yOut(d) + 5, d, "tick-label", side < 0 ? "end" : "start"); }
@@ -70,8 +70,8 @@ const keyStep = (x, k) => snap(x + k * STEP);
     text(s, x, top - 22, name, "scale-name");
   }
   el("line", { x1: xM, y1: top, x2: xM, y2: bot, class: "axis" }, s);
-  for (const f of [2.5, 3, 4, 5, 6, 8, 10, 15, 20, 30]) { tick(s, xM, yMid(f), xM + 9, yMid(f)); text(s, xM + 14, yMid(f) + 5, f, "tick-label", "start"); }
-  for (const f of [3.5, 4.5, 7, 9, 12, 25]) tick(s, xM, yMid(f), xM + 5, yMid(f), true);
+  for (const f of [2.5, 3, 4, 5, 6, 8, 10, 15, 30]) { tick(s, xM, yMid(f), xM + 9, yMid(f)); text(s, xM + 14, yMid(f) + 5, f, "tick-label", "start"); }
+  for (const f of [3.5, 4.5, 7, 9, 12, 20, 25]) tick(s, xM, yMid(f), xM + 5, yMid(f), true);
   tick(s, xM, bot, xM + 9, bot); text(s, xM + 14, bot + 5, "∞", "tick-label", "start");
   text(s, xM, top - 22, "Focal f", "scale-name");
   text(s, 180, 408, "cm on every scale", "scale-unit");
@@ -189,10 +189,11 @@ setLens(lens.u, lens.v);
 
 /* ---------- One quadratic, two drawings: w² + uw + v = 0 ---------- */
 const quad = { u: -4, v: 3 };
+const VMAX = 5;
 const qviews = [];
 function setQuad(u, v) {
   quad.u = clamp(Math.round(u * 4) / 4, -6, 6);
-  quad.v = clamp(Math.round(v * 4) / 4, -10, 4);
+  quad.v = clamp(Math.round(v * 4) / 4, -10, VMAX);
   qviews.forEach((f) => f());
 }
 const roots = () => {
@@ -213,11 +214,11 @@ const roots = () => {
   const W = (w) => [PX(1 / (1 + w)), PY((-w * w) / (1 + w))];
   const s = el("g", { class: "scales" }, svg);
   el("line", { x1: PX(0), y1: PY(6), x2: PX(0), y2: PY(-6), class: "axis" }, s);
-  el("line", { x1: PX(1), y1: PY(4), x2: PX(1), y2: PY(-10), class: "axis" }, s);
+  el("line", { x1: PX(1), y1: PY(VMAX), x2: PX(1), y2: PY(-10), class: "axis" }, s);
   for (let u = -6; u <= 6; u++) { const m = u % 2 === 0; tick(s, PX(0), PY(u), PX(0) - (m ? 9 : 5), PY(u), !m); if (m) text(s, PX(0) - 14, PY(u) + 5, fmt(u), "tick-label", "end"); }
-  for (let v = -10; v <= 4; v++) { const m = v % 2 === 0; tick(s, PX(1), PY(v), PX(1) + (m ? 9 : 5), PY(v), !m); if (m) text(s, PX(1) + 14, PY(v) + 5, fmt(v), "tick-label", "start"); }
+  for (let v = -10; v <= VMAX; v++) { const m = v % 2 === 0; tick(s, PX(1), PY(v), PX(1) + (m ? 9 : 5), PY(v), !m); if (m) text(s, PX(1) + 14, PY(v) + 5, fmt(v), "tick-label", "start"); }
   text(s, PX(0), PY(6) - 18, "u", "scale-name");
-  text(s, PX(1), PY(4) - 18, "v", "scale-name");
+  text(s, PX(1), PY(6) - 18, "v", "scale-name");
   const pts = [];
   for (let i = 0; i <= 120; i++) { const w = (8 * i) / 120; pts.push(W(w).map((q) => q.toFixed(1)).join(",")); }
   el("polyline", { points: pts.join(" "), class: "axis curve-scale" }, s);
@@ -259,7 +260,7 @@ const roots = () => {
 (function circular() {
   const svg = document.getElementById("quad-circle");
   if (!svg) return;
-  svg.setAttribute("viewBox", "0 0 360 400");
+  svg.setAttribute("viewBox", "0 0 360 480");
   const cx = 180, sc = 80, base = 230; // circle from y = 0 to 2
   const PX = (x) => cx + sc * x, PY = (y) => base - sc * y;
   const Wc = (w) => { const t = w / 3; return [(2 * t) / (1 + t * t), (2 * t * t) / (1 + t * t)]; };
@@ -280,32 +281,45 @@ const roots = () => {
   el("line", { x1: PX(-2.1), y1: PY(2), x2: PX(2.1), y2: PY(2), class: "axis" }, s);
   for (const u of [-6, -5, -4, -3, 3, 4, 5, 6]) {
     tick(s, PX(xu(u)), PY(2), PX(xu(u)), PY(2) - 9);
-    text(s, PX(xu(u)), PY(2) - 15, fmt(u), "tick-label");
+    if (Math.abs(u) !== 5) text(s, PX(xu(u)), PY(2) - 20, fmt(u), "tick-label");
   }
   for (const u of [-5.5, -4.5, -3.5, 3.5, 4.5, 5.5]) tick(s, PX(xu(u)), PY(2), PX(xu(u)), PY(2) - 5, true);
-  text(s, PX(0), PY(2) - 36, "u", "scale-name");
-  el("line", { x1: PX(0), y1: PY(2), x2: PX(0), y2: PY(yv(4)) + 6, class: "axis" }, s);
-  for (let v = -10; v <= 4; v++) {
+  text(s, PX(-1.55), PY(2) - 44, "u positive", "scale-name");
+  text(s, PX(1.55), PY(2) - 44, "u negative", "scale-name");
+  text(s, PX(0), PY(2) - 44, "u", "scale-name");
+  el("line", { x1: PX(0), y1: PY(2), x2: PX(0), y2: PY(yv(VMAX)) + 6, class: "axis" }, s);
+  for (let v = -10; v <= VMAX; v++) {
     const y = PY(yv(v)), m = v % 2 === 0;
     tick(s, PX(0), y, PX(0) + (m ? 9 : 5), y, !m);
-    if ([-10, -4, -2, 2, 4].includes(v)) text(s, PX(0) + 13, y + 5, fmt(v), "tick-label inner", "start");
+    if ([-10, -4, -2, 2, 4, 5].includes(v)) text(s, PX(0) + 13, y + 5, fmt(v), "tick-label inner", "start");
     if (v === 0) text(s, PX(0) + 13, y + 16, "0", "tick-label inner", "start");
   }
-  text(s, PX(0), PY(yv(4)) + 30, "v", "scale-name");
+  text(s, PX(0), PY(yv(VMAX)) + 30, "v", "scale-name");
   const line = el("line", { class: "index-line" }, svg);
   svg.insertBefore(line, s);
   const crossA = el("circle", { r: 4.5, class: "cross" }, svg);
   const crossB = el("circle", { r: 4.5, class: "cross" }, svg);
   const h = el("g", {}, svg);
   const toU = (x) => { const X0 = (x - cx) / sc; const m = clamp(Math.abs(X0), 1, 2); return -6 / (X0 < 0 ? -m : m); };
-  const toV = (y) => { const Y0 = clamp((base - y) / sc, yv(4), yv(-10)); return (9 * Y0) / (Y0 - 2); };
+  const toV = (y) => { const Y0 = clamp((base - y) / sc, yv(VMAX), yv(-10)); return (9 * Y0) / (Y0 - 2); };
   const a = ring(svg, h, "u", (p) => setQuad(toU(p.x), quad.v), (k) => setQuad(quad.u + k * 0.25, quad.v));
   const c = ring(svg, h, "v", (p) => setQuad(quad.u, toV(p.y)), (k) => setQuad(quad.u, quad.v + k * 0.25));
   qviews.push(() => {
-    // The line through B(v) toward A(u); A is off the tangent when |u| < 3.
-    const by = yv(quad.v), dx = -6, dy = quad.u * (2 - by), L = Math.hypot(dx, dy);
-    line.setAttribute("x1", PX((dx / L) * 3)); line.setAttribute("y1", PY(by + (dy / L) * 3));
-    line.setAttribute("x2", PX(-(dx / L) * 3)); line.setAttribute("y2", PY(by - (dy / L) * 3));
+    // The line from A(u) on the tangent through B(v) on the diameter,
+    // drawn from just beyond A to below the circle. A is off the drawn
+    // tangent when |u| < 3; then the line starts at the tangent's end.
+    const by = yv(quad.v);
+    if (quad.u === 0) {
+      line.setAttribute("x1", PX(-2.2)); line.setAttribute("y1", PY(by));
+      line.setAttribute("x2", PX(2.2)); line.setAttribute("y2", PY(by));
+    } else {
+      const xa = xu(quad.u), at = (t) => [xa * (1 - t), 2 - t * (2 - by)];
+      const t0 = Math.abs(xa) <= 2 ? -0.12 : 1 - 2.2 / Math.abs(xa);
+      const t1 = Math.max(1.12, 2.3 / (2 - by));
+      const [p0x, p0y] = at(t0), [p1x, p1y] = at(t1);
+      line.setAttribute("x1", PX(p0x)); line.setAttribute("y1", PY(p0y));
+      line.setAttribute("x2", PX(p1x)); line.setAttribute("y2", PY(p1y));
+    }
     const on = Math.abs(quad.u) >= 3;
     a.g.style.display = on ? "" : "none";
     if (on) a.at(PX(xu(quad.u)), PY(2), fmt(quad.u, 2));
@@ -324,7 +338,6 @@ qviews.push(() => {
   const r = roots();
   set("q-r", r.length === 0 ? "none" : r.map((w) => fmt(w, 2)).join(" and "));
   const D = quad.u * quad.u - 4 * quad.v;
-  set("q-o", quad.u === 0 ? "" : "");
   set("q-d", D > 0 ? "line crosses the circle twice" : D === 0 ? "line touches the circle" : "line misses the circle");
 });
 setQuad(quad.u, quad.v);
