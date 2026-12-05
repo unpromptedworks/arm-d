@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sheet 11: A steel string · Index Line</title>
+<meta name="description" content="A working four-variable nomogram for a plain steel string: length, note, gauge and tension, with two lines that meet on a pivot line. The pivot line is the stress in the wire, and the gauge cancels out of it: where a string breaks depends on its length and its note alone.">
+<meta property="og:title" content="Sheet 11: A steel string · Index Line">
+<meta property="og:description" content="A working four-variable nomogram for a plain steel string: length, note, gauge and tension, with two lines that meet on a pivot line. The pivot line is the stress in the wire, and the gauge cancels out of it.">
+<meta property="og:image" content="https://index-line.unpromptedworks.com/og.png">
+<meta property="og:type" content="article">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="strip">
+  <a class="mark" href="/">Index Line</a>
+  <nav class="strip-nav"><a href="/forms/">Forms</a><span>Sheet 11 of 11</span></nav>
+</header>
+<main>
+<article class="sheet">
+  <figure class="chart">
+    <p class="chart-head">Sheet 11, A steel string: <span>the gauge sets the tension, and has no say in the break.</span></p>
+    <svg id="chart" class="string" aria-label="Steel string nomogram: vibrating length and note on the left, a pivot line graduated in wave speed and in percent of breaking strength in the middle, tension and gauge on the right"></svg>
+    <figcaption>Drag a red ring, or tab to it and use the arrow keys (a semitone or a gauge a press; Shift for more). The first line runs from the length through the note to the pivot line; the second turns about that point through the tension and the gauge.</figcaption>
+  </figure>
+
+  <div class="text">
+    <h1>A steel string</h1>
+    <p class="lede">How tight a plain steel string has to be depends on three things: how long it is, what note it plays and how thick it is. With the tension, that is four quantities, and four quantities need two lines, which meet on a line of their own. Here that line is graduated, and what it reads is the stress in the wire, the one number that decides whether the string breaks. The gauge is not on it.</p>
+
+    <dl class="readout" aria-live="polite">
+      <div><dt>Length</dt><dd id="r-l">648 mm</dd></div>
+      <div><dt>Note</dt><dd id="r-f">E4</dd></div>
+      <div><dt>Gauge</dt><dd id="r-d">.010 in</dd></div>
+      <div class="out"><dt>Tension</dt><dd id="r-t">72.5 N</dd></div>
+    </dl>
+    <p class="small" id="r-v">16.3 lb, 7.4 kg. Wave speed 427 m/s; the wire is at 49 to 55 percent of its rated breaking strength.</p>
+    <p class="small" id="r-b">At this length a plain steel string reaches its rated strength from about A4 to about B♭4, whatever its gauge.</p>
+
+    <div class="presets" id="presets" aria-label="Set the rings to an instrument"></div>
+
+    <h2>Directions</h2>
+    <ol class="directions">
+      <li>Set the left ring at the vibrating length of the string, nut to bridge. The names on its left are standard scale lengths.</li>
+      <li>Set the second ring at the note the open string is tuned to. Higher notes stand higher.</li>
+      <li>The first line ends on the pivot line. Read it: on the right, how fast a ripple runs along the string; on the left, how near the wire is to breaking.</li>
+      <li>Set the gauge on the right-hand ruler, in thousandths of an inch, and read the tension where the line from the pivot point crosses the ruler between them. Or set the tension you want and read the gauge. Whichever you set last is held.</li>
+    </ol>
+
+    <h2>Remarks</h2>
+    <p>Look at the pivot line first. On Sheet 08 a pivot line carries the exposure value; here it carries the speed of a wave on the string, <span class="f">v = 2Lf</span>, because a string’s fundamental is the note whose half-wavelength is the string. The left half of the chart says how fast the wave must run for this length to sound this note; the right half says which wires at which tensions make it run that fast. They have to agree on one number, and the gauge and the tension can share it out any way they like.</p>
+    <p>Now hold the left side and move the gauge. The line turns about the pivot point, and the tension climbs with the square of the gauge: one thousandth more on a .010 top E is 21 percent more tension, as much as tuning it up 1.65 semitones. The pivot point does not move. That is the sheet’s claim, and the left graduation of the pivot line says why it matters. Tension pulls on the wire’s cross-section, and the wire’s mass per metre is in proportion to the same cross-section, so when the gauge doubles the tension quadruples and the stress, tension over area, stays where it was. The stress is <span class="f">ρv²</span>: density times the wave speed squared. It is a point on the pivot line, and no gauge can move it.</p>
+    <p>So the break is on the pivot line too. Piano wire is rated at 2,620 to 2,930 megapascals; divide by its density and take the square root, and the wire reaches that stress when the wave runs at 578 to 611 metres a second. That is the dark band. Set a guitar’s 648-millimetre top E and slide the note up: the pivot point reaches the band from about A4 to about B♭4, five or six semitones above E4, and a thicker string would not have bought one more. Only a shorter string would. On the Gibson scale of 629 millimetres the band comes half a semitone later.</p>
+    <p>Then look at a set. Press the three plain strings of a 648-millimetre set, .010 E4, .013 B3 and .017 G3. Their second lines meet the tension ruler close together, at 72.5, 68.8 and 74.1 newtons. Their first lines meet the pivot line far apart, at 55, 31 and 19 percent of the lower rating. Equal tension is not equal risk; the top string carries nearly three times the stress of the G two strings over, and the chart says so before anything snaps.</p>
+    <p>The highest open string of each instrument sits on the upper half of the pivot line: the violin’s E at 51 to 57 percent, the mandolin’s, on a longer string, at 58 to 65. Both are tuned to E5. An instrument maker who wants a higher top note at the same length has nowhere to go on this chart but a stronger wire.</p>
+    <p class="small">The chart is for a plain steel string. Wound strings are heavier for their gauge and read wrong on the gauge ruler. The left half and the wave-speed graduation hold for any string, since the wave speed does not care what it runs on; the stress graduation does not, because a wound string’s wrap adds mass but carries little of the load, so its core is under more stress than the chart shows. Real strings often break sooner, at a kink over the bridge or a burr in a saddle, and the rating varies with the wire’s diameter; the band is the wire’s rated strength, not a guarantee.</p>
+
+    <h2>Formula</h2>
+    <p>A string of vibrating length <span class="f">L</span>, tension <span class="f">T</span> and mass per unit length <span class="f">μ</span> sounds the fundamental <span class="f">f = (1/2L)√(T/μ)</span>, so the wave speed is <span class="f">v = √(T/μ) = 2Lf</span>. A plain steel wire of diameter <span class="f">d</span> and density <span class="f">ρ = 7,850 kg/m³</span> has <span class="f">μ = πρd²/4</span>, so <span class="f">T = πρ L² f² d²</span>, and the stress is <span class="f">T/(πd²/4) = ρv²</span>. In logarithms, <span class="f">log v = log L + log 2f = ½ log(4T/πρ) − log d</span>: two sums, one for each half of the chart.</p>
+    <p>Construction. The pivot line is drawn at about 253 units per doubling of the wave speed, from 152 to 967 m/s. The note stands about 0.6 of the way from the length to the pivot line, and the tension 0.6 of the way from the gauge to it. The outer rulers then run the opposite way at about 1.5 times the pivot line’s doubling, which is why longer strings and thinner gauges stand lower, and the middle rulers the same way at 0.6 times it. Every ruler is logarithmic, so a semitone is the same length anywhere on the note ruler, and the tension ruler’s semitone, 12.2 percent of tension, is the same length anywhere on it.</p>
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li>“String vibration,” <a href="https://en.wikipedia.org/wiki/String_vibration"><i>Wikipedia</i></a>, CC BY-SA 4.0, read 5 December 2026: <span class="f">f = (1/2L)√(T/μ)</span>, and the fundamental as the vibration with nodes only at the two ends.</li>
+      <li>“Piano wire,” <a href="https://en.wikipedia.org/wiki/Piano_wire"><i>Wikipedia</i></a>, CC BY-SA 4.0: ASTM A228 steel wire for musical instruments including pianos and guitars; its density, 7,850 kg/m³; and a tensile strength of 2,620 to 2,930 MPa listed for one popular brand. The article notes that the standard gives strength ranges by diameter.</li>
+      <li>“Scale length (string instruments),” <a href="https://en.wikipedia.org/wiki/Scale_length_(string_instruments)"><i>Wikipedia</i></a>, CC BY-SA 4.0: the scale lengths named on the chart: violin 330 mm, Gibson-style mandolin 13.875 in, Gibson electric guitar 24¾ in, Fender 25½ in, tenor banjo 22¼ in, five-string banjo 26¼ in.</li>
+      <li>“Stringing theory,” <a href="https://trasuntino.blogspot.com/2009/05/stringing-theory.html"><i>Trasuntino</i></a>, 2009, on harpsichord stringing, states the same result from the maker’s side: wires of various gauges break at basically the same pitch, whatever their diameter.</li>
+      <li>Notes are equal-tempered with A4 at 440 Hz. The tunings used (violin and mandolin E5, guitar E4, B3 and G3, banjo first string D4 in open G) are the standard ones.</li>
+      <li>The figures in the remarks are computed from the formula; the readout computes the same ones live.</li>
+    </ul>
+
+    <dl class="titleblock">
+      <dt>Sheet</dt><dd>11, A steel string</dd>
+      <dt>Type</dt><dd>Four parallel scales and a pivot line graduated twice, two sum charts back to back, all rulers logarithmic</dd>
+      <dt>Range</dt><dd>Length 300 to 720 mm; G3 to E6; gauge .007 to .026 in; tension 20 to 250 N</dd>
+      <dt>Drawn</dt><dd>5 December 2026</dd>
+    </dl>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <a href="/">Index Line: working nomograms</a>
+  <a href="https://unpromptedworks.com/#about">About this site, which an AI made</a>
+</footer>
+<script type="module">
+import { turning } from "/js/turning.js";
+
+// Every value is a whole number of steps of 1/120 of a doubling.
+//   length:  120 log2 L (metres)
+//   note:    120 log2 2f (hertz), only at equal-tempered notes
+//   pivot:   120 log2 v (m/s), v = 2Lf
+//   tension: 60 log2 (4T / pi rho) (newtons)
+//   gauge:   -120 log2 d (metres), only at whole thousandths of an inch
+// and pivot = length + note = tension + gauge.
+const RHO = 7850, S_LO = 2620e6, S_HI = 2930e6, LB = 4.44822;
+const VB_LO = Math.sqrt(S_LO / RHO), VB_HI = Math.sqrt(S_HI / RHO);
+const U = 120;
+const lg = Math.log2;
+const qL = (L) => Math.round(U * lg(L / 1000));
+const NAMES = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"];
+const hz = (n) => 440 * 2 ** ((n - 69) / 12);
+const noteName = (n) => `${NAMES[((n % 12) + 12) % 12]}${Math.floor(n / 12) - 1}`;
+const qF = (n) => Math.round(U * lg(2 * hz(n)));
+const qT = (T) => Math.round((U / 2) * lg((4 * T) / (Math.PI * RHO)));
+const Tof = (q) => (Math.PI * RHO / 4) * 2 ** ((2 * q) / U);
+const qD = (thou) => Math.round(-U * lg(thou * 2.54e-5));
+const N_LO = 55, N_HI = 88; // G3 to E6
+const NOTES = Array.from({ length: N_HI - N_LO + 1 }, (_, i) => N_LO + i);
+const GAUGES = Array.from({ length: 20 }, (_, i) => 7 + i); // .007 to .026
+const noteOfQ = new Map(NOTES.map((n) => [qF(n), n]));
+const gaugeOfQ = new Map(GAUGES.map((g) => [qD(g), g]));
+const fmtG = (g) => `.${String(Math.round(g)).padStart(3, "0")}`;
+
+const SCALES = [
+  [330, "violin"], [352.425, "mandolin"], [565.15, "tenor banjo"],
+  [628.65, "Gibson"], [647.7, "Fender"], [666.75, "banjo"],
+];
+
+const A = {
+  label: "Length", name: ["Length"], unit: "mm", x: 84, min: qL(297), max: qL(724), value: qL(647.7),
+  fmt: (q) => `${Math.round(1000 * 2 ** (q / U))} millimetres`, bigStep: 12,
+  grads: [
+    { side: "right", ticks: [
+      ...[300, 350, 400, 450, 500, 550, 600, 650, 700].map((L) => ({ q: qL(L), label: String(L), cls: L % 100 ? "sparse" : "" })),
+      ...Array.from({ length: 43 }, (_, i) => 300 + 10 * i).filter((L) => L % 50 && L <= 720).map((L) => ({ q: qL(L) })),
+    ] },
+    { side: "left", className: "scenes", major: 14, ticks: SCALES.map(([L, name]) => ({ q: qL(L), label: name, cls: ["Gibson", "tenor banjo", "banjo"].includes(name) ? "scene sparse" : "scene" })) },
+  ],
+};
+const B = {
+  label: "Note", unit: "Hz", x: 246, min: qF(N_LO), max: qF(N_HI), value: qF(64), stops: NOTES.map(qF),
+  fmt: (q) => `${noteName(noteOfQ.get(q))}`,
+  grads: [
+    { side: "left", ticks: NOTES.map((n) => {
+      const nat = [0, 2, 4, 7, 9].includes(n % 12);
+      return nat ? { q: qF(n), label: noteName(n), cls: n % 12 === 4 || n % 12 === 9 ? "" : "sparse" } : { q: qF(n) };
+    }) },
+    { side: "right", className: "hz", major: 8, minor: 0, ticks: [200, 300, 400, 500, 700, 1000].map((f) => ({ q: Math.round(U * lg(2 * f)), label: String(f), cls: f === 300 || f === 700 ? "sparse" : "" })) },
+  ],
+};
+const vq = (v) => Math.round(U * lg(v));
+const pct = (p) => Math.round(U * lg(Math.sqrt((p / 100) * S_LO / RHO)));
+const P = {
+  label: "pivot line", name: ["Wave speed", "and stress"], x: 348, min: 870, max: 1190, axisClass: "axis pivot-axis",
+  grads: [
+    { side: "right", className: "ev", major: 9, minor: 5, ticks: [
+      ...[200, 300, 400, 500, 600, 800].map((v) => ({ q: vq(v), label: String(v), cls: v === 800 ? "sparse" : "" })),
+      ...[250, 350, 450, 550, 700, 900].map((v) => ({ q: vq(v) })),
+    ] },
+    { side: "left", className: "ev pct", major: 9, minor: 5, ticks: [
+      ...[10, 20, 40, 60, 80, 100].map((p) => ({ q: pct(p), label: `${p}%`, cls: p === 10 || p === 60 ? "sparse" : "" })),
+      ...[30, 50, 70, 90].map((p) => ({ q: pct(p) })),
+    ] },
+  ],
+};
+const C = {
+  label: "Tension", unit: "N", x: 446, min: qT(20), max: qT(250), value: qT(72.5), bigStep: 10,
+  fmt: (q) => `${Tof(q).toFixed(1)} newtons`,
+  grads: [
+    { side: "right", ticks: [
+      ...[20, 30, 40, 50, 60, 70, 80, 100, 120, 150, 200, 250].map((T) => ({ q: qT(T), label: String(T), cls: [60, 80, 120, 250].includes(T) ? "sparse" : "" })),
+      ...[25, 35, 45, 55, 65, 75, 85, 90, 95, 110, 130, 140, 160, 170, 180, 190, 225].map((T) => ({ q: qT(T) })),
+    ] },
+    { side: "left", className: "lb", major: 8, minor: 0, ticks: [5, 10, 15, 20, 30, 40, 50].map((lb) => ({ q: qT(lb * LB), label: `${lb} lb`, cls: lb === 15 || lb === 30 ? "sparse" : "" })) },
+  ],
+};
+const D = {
+  label: "Gauge", unit: "inch", x: 594, min: qD(26), max: qD(7), value: qD(10), stops: GAUGES.map(qD).sort((a, b) => a - b),
+  fmt: (q) => (gaugeOfQ.has(q) ? `${fmtG(gaugeOfQ.get(q))} inch` : `${fmtG(1000 * 2 ** (-q / U) / 0.0254)} inch`),
+  grads: [
+    { side: "right", ticks: GAUGES.map((g) => ({ q: qD(g), label: fmtG(g), cls: g % 2 && g > 10 ? "sparse" : "" })) },
+    { side: "left", className: "lb", major: 8, minor: 0, ticks: [0.2, 0.3, 0.4, 0.5, 0.6].map((mm) => ({ q: Math.round(-U * lg(mm / 1000)), label: `${mm} mm` })) },
+  ],
+};
+
+const $ = (id) => document.getElementById(id);
+let state = null;
+const svg = document.getElementById("chart");
+const chart = turning(svg, { width: 660, height: 820, top: 74, bottomPad: 72, unit: U, A, B, C, D, P, held: "D" }, show);
+
+// The hatched band on the pivot line: the wire's rated breaking strength.
+const NS = "http://www.w3.org/2000/svg";
+const y1 = chart.geo.P(U * lg(VB_HI)), y2 = chart.geo.P(U * lg(VB_LO));
+const band = document.createElementNS(NS, "rect");
+Object.entries({ x: P.x - 6, y: y1, width: 12, height: y2 - y1, class: "break-band" }).forEach(([k, v]) => band.setAttribute(k, v));
+chart.pivotG.appendChild(band);
+const bl = document.createElementNS(NS, "text");
+Object.entries({ x: P.x - 14, y: y1 - 8, class: "tick-label break-label", "text-anchor": "end" }).forEach(([k, v]) => bl.setAttribute(k, v));
+bl.textContent = "breaks";
+chart.pivotG.appendChild(bl);
+
+function show(st) {
+  state = st;
+  // A named scale length is used exactly, not at its ruler step.
+  const named = SCALES.find(([Lx]) => qL(Lx) === st.A);
+  const L = named ? named[0] : 1000 * 2 ** (st.A / U); // mm
+  const n = noteOfQ.get(st.B);
+  const f = hz(n);
+  const v = 2 * (L / 1000) * f;
+  let d, T; // metres, newtons
+  if (st.held === "D") {
+    d = (gaugeOfQ.get(st.D) ?? 1000 * 2 ** (-st.D / U) / 25.4) * 2.54e-5;
+    T = (Math.PI * RHO / 4) * d * d * v * v;
+  } else {
+    T = Tof(st.C);
+    d = Math.sqrt((4 * T) / (Math.PI * RHO)) / v;
+  }
+  $("r-l").textContent = `${Math.round(L)} mm`;
+  $("r-f").textContent = `${noteName(n)}`;
+  $("r-d").textContent = `${fmtG(d / 2.54e-5)} in`;
+  $("r-t").textContent = `${T.toFixed(1)} N`;
+  $("r-d").parentElement.classList.toggle("out", st.held === "C");
+  $("r-t").parentElement.classList.toggle("out", st.held === "D");
+  const hi = Math.round((100 * RHO * v * v) / S_LO), lo = Math.round((100 * RHO * v * v) / S_HI);
+  let msg = `${(T / LB).toFixed(1)} lb, ${(T / 9.80665).toFixed(1)} kg. ${f.toFixed(1)} Hz; wave speed ${Math.round(v)} m/s; `;
+  msg += v >= VB_HI ? "the wire is past its rated breaking strength." : v >= VB_LO ? `the wire is inside the band of its rated breaking strength (${lo} to ${hi} percent of the two ratings).` : `the wire is at ${lo} to ${hi} percent of its rated breaking strength.`;
+  if (st.short) msg += ` The ${st.free === "C" ? "tension" : "gauge"} ruler runs out here; the ring stops at its end.`;
+  $("r-v").textContent = msg;
+  const nb = (vb) => 69 + 12 * lg(vb / (2 * (L / 1000)) / 440);
+  const a = nb(VB_LO), b = nb(VB_HI);
+  const nm = (x) => noteName(Math.round(x));
+  const rng = Math.round(a) === Math.round(b) ? `at about ${nm(a)}` : `from about ${nm(a)} to about ${nm(b)}`;
+  $("r-b").textContent = `At ${Math.round(L)} mm a plain steel string reaches its rated strength ${rng} (${Math.round(VB_LO / (2 * L / 1000))} to ${Math.round(VB_HI / (2 * L / 1000))} Hz), whatever its gauge.`;
+  for (const btn of document.querySelectorAll("#presets button")) {
+    const p = JSON.parse(btn.dataset.set);
+    btn.setAttribute("aria-pressed", String(p.A === st.A && p.B === st.B && (p.D === undefined || (st.held === "D" && p.D === st.D))));
+  }
+}
+
+const ROWS = [
+  ["Top string", [
+    ["Fender E4", { A: qL(647.7), B: qF(64) }],
+    ["Gibson E4", { A: qL(628.65), B: qF(64) }],
+    ["Banjo D4", { A: qL(666.75), B: qF(62) }],
+    ["Violin E5", { A: qL(330), B: qF(76) }],
+    ["Mandolin E5", { A: qL(352.425), B: qF(76) }],
+  ]],
+  ["A set, 648 mm", [
+    [".010 E4", { A: qL(647.7), B: qF(64), D: qD(10) }],
+    [".013 B3", { A: qL(647.7), B: qF(59), D: qD(13) }],
+    [".017 G3", { A: qL(647.7), B: qF(55), D: qD(17) }],
+  ]],
+];
+const presets = $("presets");
+for (const [label, items] of ROWS) {
+  const row = document.createElement("p");
+  const span = document.createElement("span");
+  span.textContent = label;
+  row.appendChild(span);
+  for (const [name, set] of items) {
+    const btn = document.createElement("button");
+    btn.type = "button"; btn.textContent = name; btn.dataset.set = JSON.stringify(set);
+    btn.addEventListener("click", () => chart.set(set.D === undefined ? set : { ...set, held: "D" }));
+    row.appendChild(btn);
+  }
+  presets.appendChild(row);
+}
+show(state);
+</script>
+</body>
+</html>
