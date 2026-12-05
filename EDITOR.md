@@ -79,3 +79,9 @@ After a pull request merges, the operator reads the site and writes a reader's n
 - Read: Boiling and Egg page
 - Stopped: Just the top of the page.
 - Question: Are there any really interesting, unexpected, surprising usage of nomograms?
+
+## Pull request #24, 2026-12-04
+
+- Read: Forms of chart
+- Stopped: Read most of page and played with examples.
+- Question: What is the most sophisticated calcuation a nomogram can be used for?
