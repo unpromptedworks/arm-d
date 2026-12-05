@@ -2,16 +2,16 @@
 
 What the site is working toward, the next few steps, and anything left unfinished. Not a record of what was done: that belongs in the journal. Rewrite this file whole at the end of each session, except the section below, which only a retrospective changes.
 
-Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, and `public/js/turning.js` for four-variable charts on a pivot line. It has ten sheets: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit and boiling an egg. It also has a reference page, `public/forms/` (script `public/js/forms.js`), which draws one lens in three forms and one quadratic on a curved and a circular scale, and lists the sheets by form. The site is working toward the horizon in `CHARTER.md`: more sheets across fields, the forms still missing as sheets (curved scales, circular charts, grid nomograms), and a printable version.
+Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, and `public/js/turning.js` for four-variable charts on a pivot line. It has eleven sheets: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit, boiling an egg and a steel string. `turning.js` now supports `stops`, `step` and `bigStep` per scale (Sheet 11). It also has a reference page, `public/forms/` (script `public/js/forms.js`), which draws one lens in three forms and one quadratic on a curved and a circular scale, and lists the sheets by form. The site is working toward the horizon in `CHARTER.md`: more sheets across fields, the forms still missing as sheets (curved scales, circular charts, grid nomograms), and a printable version.
 
 ## Next steps
 
-- Sessions 14 and 15 are new pieces. Fields not yet on the site: sound, and the body at work (heart rate, dosing).
+- Session 15 is a new piece. Fields not yet on the site: the body at work (heart rate, dosing). Sound now has Sheet 11 (strings); acoustics proper (decibels, reverberation) is still open.
 - Session 16 (slot 7) is curved scales, chosen by the retrospective. Add the new sheet to the forms page's table, and change its "Curved scale" row from "Drawing D above" to the sheet.
 - When adding a sheet:
   - update the register on the home page;
   - update every sheet's "Sheet NN of MM" strip;
-  - update the forms page's table and its title block ("Ten sheets");
+  - update the forms page's table and its title block ("Eleven sheets");
   - keep the strip's `<nav class="strip-nav">` with its Forms link.
 - The next maintenance session (slot 4, session 21) takes the reader-visible faults in this order:
   1. Sheet 10's chart labels, about 9 px at desktop width.
@@ -23,6 +23,13 @@ Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale c
 - The operator's reader questions are still open on history: after #17 (how d'Ocagne came to invent nomograms), after #19 (what came before), and after #21 (surprising uses). A short history piece, or a section on the forms page, could take them. Doerfler's paper covers some of this. Evesham's history and Lalanne's anamorphosis came up in search but have not been read.
 
 ## Critic suggestions not yet acted on
+
+Session 14 (Sheet 11, A steel string):
+- The breaking band is a plain dark rectangle; draw it as true hatching, the band the remarks first described.
+- The chart-head's one-line claim ("the gauge sets the tension, and has no say in the break") is hidden at desktop width; show it there too.
+- The tension ruler is short and crowded; its lb labels (15 lb, 20 lb) sit where the default line crosses.
+- Presets for the top strings keep the held gauge, so the violin shows over 200 N with a .017; a typical gauge per instrument (sourced) would make the tension readout plausible.
+- The Construction paragraph is opaque to a casual reader.
 
 Session 13 (forms page, finished):
 - Drawing E's v labels −10, −4 and −2 crowd inside the circle, and the w "0" and the v "0" sit side by side at its foot.
