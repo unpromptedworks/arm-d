@@ -16,6 +16,10 @@
 //
 // Values are kept as whole steps (cfg.unit steps per unit of q: three on
 // Sheet 08, for thirds of a stop), so the arithmetic never drifts.
+// A scale may list s.stops, the only steps its ring may rest on (sorted,
+// ascending): a drag snaps to the nearest and an arrow key moves to the
+// next. s.bigStep sets how far Shift and an arrow move a ring (default:
+// one unit).
 
 const NS = "http://www.w3.org/2000/svg";
 
@@ -126,7 +130,8 @@ export function turning(svg, cfg, onChange) {
     const fromY = (y) => {
       const q0 = s.min, q1 = s.max;
       const t = (y - yOf(q0)) / (yOf(q1) - yOf(q0));
-      return clampTo(s, Math.round(q0 + t * (q1 - q0)));
+      const q = clampTo(s, Math.round(q0 + t * (q1 - q0)));
+      return s.stops ? s.stops.reduce((m, v) => (Math.abs(v - q) < Math.abs(m - q) ? v : m)) : q;
     };
     const toSvgY = (evt) => {
       const pt = svg.createSVGPoint();
@@ -158,13 +163,20 @@ export function turning(svg, cfg, onChange) {
     // scale runs.
     const upIsMore = yOf(s.max) < yOf(s.min);
     g.addEventListener("keydown", (evt) => {
-      const big = evt.shiftKey ? per : 1;
+      const big = evt.shiftKey ? (s.bigStep ?? per) : (s.step ?? 1);
       let v = state[key];
-      if (evt.key === "ArrowUp" || evt.key === "ArrowRight") v += (upIsMore ? 1 : -1) * big;
-      else if (evt.key === "ArrowDown" || evt.key === "ArrowLeft") v -= (upIsMore ? 1 : -1) * big;
+      let dir = 0;
+      if (evt.key === "ArrowUp" || evt.key === "ArrowRight") dir = upIsMore ? 1 : -1;
+      else if (evt.key === "ArrowDown" || evt.key === "ArrowLeft") dir = upIsMore ? -1 : 1;
       else if (evt.key === "Home") v = s.min;
       else if (evt.key === "End") v = s.max;
       else return;
+      if (dir && s.stops) {
+        const i = s.stops.indexOf(v);
+        const j = i < 0 ? 0 : i + dir * (evt.shiftKey ? 3 : 1);
+        v = s.stops[Math.max(0, Math.min(s.stops.length - 1, j))];
+      } else if (dir) v += dir * big;
+      else if (s.stops) v = evt.key === "Home" ? s.stops[0] : s.stops[s.stops.length - 1];
       set(clampTo(s, v));
       evt.preventDefault();
     });

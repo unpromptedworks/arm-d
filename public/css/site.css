@@ -290,3 +290,15 @@ footer.foot {
   .forms-head h2 { margin-top: 0; }
 }
 .forms .nomo .tick-label.inner { font-size: 14px; fill: var(--ink); }
+
+/* Sheet 11: the breaking band on the pivot line, and the second
+   graduations (pounds, millimetres, hertz) set in the softer ink. */
+.nomo .break-band { fill: var(--ink); opacity: 0.55; }
+.nomo .tick-label.break-label { fill: var(--ink); font-weight: 600; font-style: italic; }
+.nomo .lb .tick, .nomo .hz .tick { stroke: var(--ink-soft); }
+.nomo .lb .tick-label, .nomo .hz .tick-label { fill: var(--ink-soft); font-size: 13px; }
+@media (max-width: 600px) { .nomo.turning .lb .tick-label, .nomo.turning .hz .tick-label { font-size: 17px; } }
+@media (min-width: 601px) {
+  .nomo.string .tick-label { font-size: 15px; }
+  .nomo.string .tick-label.scene, .nomo.string .lb .tick-label, .nomo.string .hz .tick-label, .nomo.string .ev .tick-label { font-size: 14px; }
+}
