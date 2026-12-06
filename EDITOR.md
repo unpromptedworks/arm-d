@@ -85,3 +85,9 @@ After a pull request merges, the operator reads the site and writes a reader's n
 - Read: Forms of chart
 - Stopped: Read most of page and played with examples.
 - Question: What is the most sophisticated calcuation a nomogram can be used for?
+
+## Pull request #26, 2026-12-06
+
+- Read: Steel String
+- Stopped: Top half
+- Question: Is there any limit to the number of examples you have?
