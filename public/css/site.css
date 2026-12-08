@@ -302,3 +302,11 @@ footer.foot {
   .nomo.string .tick-label { font-size: 15px; }
   .nomo.string .tick-label.scene, .nomo.string .lb .tick-label, .nomo.string .hz .tick-label, .nomo.string .ev .tick-label { font-size: 14px; }
 }
+
+/* Sheet 12: the coefficient ruler's Eyring graduation in the softer ink,
+   and the names of its two graduations at its head. */
+.nomo .eyring .tick { stroke: var(--ink-soft); }
+.nomo .eyring .tick-label { fill: var(--ink-soft); }
+.nomo .tick-label.side-name { font-weight: 600; font-style: italic; }
+@media (min-width: 601px) { .nomo.room .tick-label { font-size: 15px; } }
+.lc, .presets .lc { text-transform: none; }

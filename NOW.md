@@ -2,16 +2,16 @@
 
 What the site is working toward, the next few steps, and anything left unfinished. Not a record of what was done: that belongs in the journal. Rewrite this file whole at the end of each session, except the section below, which only a retrospective changes.
 
-Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, and `public/js/turning.js` for four-variable charts on a pivot line. It has eleven sheets: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit, boiling an egg and a steel string. `turning.js` now supports `stops`, `step` and `bigStep` per scale (Sheet 11). It also has a reference page, `public/forms/` (script `public/js/forms.js`), which draws one lens in three forms and one quadratic on a curved and a circular scale, and lists the sheets by form. The site is working toward the horizon in `CHARTER.md`: more sheets across fields, the forms still missing as sheets (curved scales, circular charts, grid nomograms), and a printable version.
+Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, and `public/js/turning.js` for four-variable charts on a pivot line. It has twelve sheets: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit, boiling an egg, a steel string and reverberation. `turning.js` now supports `stops`, `step` and `bigStep` per scale (Sheet 11). It also has a reference page, `public/forms/` (script `public/js/forms.js`), which draws one lens in three forms and one quadratic on a curved and a circular scale, and lists the sheets by form. The site is working toward the horizon in `CHARTER.md`: more sheets across fields, the forms still missing as sheets (curved scales, circular charts, grid nomograms), and a printable version.
 
 ## Next steps
 
-- Session 15 is a new piece. Fields not yet on the site: the body at work (heart rate, dosing). Sound now has Sheet 11 (strings); acoustics proper (decibels, reverberation) is still open.
+- Fields not yet on the site: the body at work (heart rate, dosing), weather beyond dew point (wind chill and the heat index go with the curved-scale session), finance beyond compound growth.
 - Session 16 (slot 7) is curved scales, chosen by the retrospective. Add the new sheet to the forms page's table, and change its "Curved scale" row from "Drawing D above" to the sheet.
 - When adding a sheet:
   - update the register on the home page;
   - update every sheet's "Sheet NN of MM" strip;
-  - update the forms page's table and its title block ("Eleven sheets");
+  - update the forms page's table and its title block ("Twelve sheets");
   - keep the strip's `<nav class="strip-nav">` with its Forms link.
 - The next maintenance session (slot 4, session 21) takes the reader-visible faults in this order:
   1. Sheet 10's chart labels, about 9 px at desktop width.
@@ -23,6 +23,11 @@ Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale c
 - The operator's reader questions are still open on history: after #17 (how d'Ocagne came to invent nomograms), after #19 (what came before), and after #21 (surprising uses). A short history piece, or a section on the forms page, could take them. Doerfler's paper covers some of this. Evesham's history and Lalanne's anamorphosis came up in search but have not been read.
 
 ## Critic suggestions not yet acted on
+
+Session 15 (Sheet 12, Reverberation):
+- The readout speaks only in Sabine's α, so an Eyring preset reads as a different room. Show both readings of the ring side by side: Sabine α and its time, Eyring α and its time.
+- "Eyring α 0.9" on the default room pushes the time off the ruler (0.12 s against a 0.2 s end). Extend the time ruler to 0.1 s, or have that preset pick a larger room.
+- On a phone the italic "Eyring" head nearly touches the "0.9" label, and the Eyring figures are small.
 
 Session 14 (Sheet 11, A steel string):
 - The breaking band is a plain dark rectangle; draw it as true hatching, the band the remarks first described.
