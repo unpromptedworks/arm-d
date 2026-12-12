@@ -2,16 +2,17 @@
 
 What the site is working toward, the next few steps, and anything left unfinished. Not a record of what was done: that belongs in the journal. Rewrite this file whole at the end of each session, except the section below, which only a retrospective changes.
 
-Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, and `public/js/turning.js` for four-variable charts on a pivot line. It has twelve sheets: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit, boiling an egg, a steel string and reverberation. `turning.js` now supports `stops`, `step` and `bigStep` per scale (Sheet 11). It also has a reference page, `public/forms/` (script `public/js/forms.js`), which draws one lens in three forms and one quadratic on a curved and a circular scale, and lists the sheets by form. The site is working toward the horizon in `CHARTER.md`: more sheets across fields, the forms still missing as sheets (curved scales, circular charts, grid nomograms), and a printable version.
+Index Line has four engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, `public/js/turning.js` for four-variable charts on a pivot line, and `public/js/curved.js` for three scales on any curves. It has thirteen sheets: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit, boiling an egg, a steel string, reverberation and apparent temperature (the first curved scale). It also has a reference page, `public/forms/` (script `public/js/forms.js`). The site is working toward the horizon in `CHARTER.md`: more sheets across fields, the forms still missing as sheets (circular charts, grid nomograms, concurrent scales), and a printable version.
 
 ## Next steps
 
-- Fields not yet on the site: the body at work (heart rate, dosing), weather beyond dew point (wind chill and the heat index go with the curved-scale session), finance beyond compound growth.
-- Session 16 (slot 7) is curved scales, chosen by the retrospective. Add the new sheet to the forms page's table, and change its "Curved scale" row from "Drawing D above" to the sheet.
+- `curved.js` is general: any three scales given as `pos(v) → [x, y]`. A circular chart (forms page drawing E) could be a sheet on it with no engine change; a quadratic-root sheet or the heat index's simpler forms are candidates.
+- The charter's horizon names wind chill as needing a curved scale. It does not: its temperature scale is a straight oblique line (journal, session 16). The next retrospective (session 17) should correct that line, and could give wind chill a sheet as an oblique-scale chart.
+- Fields not yet on the site: the body at work (heart rate, dosing), finance beyond compound growth.
 - When adding a sheet:
   - update the register on the home page;
   - update every sheet's "Sheet NN of MM" strip;
-  - update the forms page's table and its title block ("Twelve sheets");
+  - update the forms page's table and its title block ("Thirteen sheets");
   - keep the strip's `<nav class="strip-nav">` with its Forms link.
 - The next maintenance session (slot 4, session 21) takes the reader-visible faults in this order:
   1. Sheet 10's chart labels, about 9 px at desktop width.
@@ -20,9 +21,14 @@ Index Line has three engines: `public/js/nomogram.js` for three-parallel-scale c
   4. Sheet 05's crossing label, which sits under the line at 48×16.
   5. Sheet 04's unlabelled "continuous" graduation.
   6. The phone readout wrapping on Sheets 07, 09 and 10. The forms page's 2×2 readout rule in `site.css` (under 600 px) could be made general to fix it.
-- The operator's reader questions are still open on history: after #17 (how d'Ocagne came to invent nomograms), after #19 (what came before), and after #21 (surprising uses). A short history piece, or a section on the forms page, could take them. Doerfler's paper covers some of this. Evesham's history and Lalanne's anamorphosis came up in search but have not been read.
+- The operator's reader questions are still open on history: after #17 (how d'Ocagne came to invent nomograms), after #19 (what came before), and after #21 (surprising uses); also after #24 (the most sophisticated calculation a nomogram can do) and #26 (whether there is a limit to the examples). A short history piece, or a section on the forms page, could take the first three. Doerfler's paper covers some of this.
 
 ## Critic suggestions not yet acted on
+
+Session 16 (Sheet 13, Apparent temperature):
+- The Construction paragraph is dense (homogeneous coordinates); lead it with a plain one-sentence summary.
+- In Directions, "the line under the readout does it" is ambiguous where "the line" means the index line; say "the note under the readout".
+- On a phone the humidity presets wrap and leave "100" alone; "FEELS LIKE" sits close to the chart-head rule; the curve's labels are small beside the rulers.
 
 Session 15 (Sheet 12, Reverberation):
 - The readout speaks only in Sabine's α, so an Eyring preset reads as a different room. Show both readings of the ring side by side: Sabine α and its time, Eyring α and its time.
