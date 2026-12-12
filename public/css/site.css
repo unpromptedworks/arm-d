@@ -310,3 +310,12 @@ footer.foot {
 .nomo .tick-label.side-name { font-weight: 600; font-style: italic; }
 @media (min-width: 601px) { .nomo.room .tick-label { font-size: 15px; } }
 .lc, .presets .lc { text-transform: none; }
+
+/* Sheet 13: a curved scale (public/js/curved.js). */
+.nomo.curved .scales { pointer-events: none; }
+.nomo.curved .axis { fill: none; }
+.nomo.curved .axis.ext { stroke: var(--ink-soft); stroke-width: 1.2; stroke-dasharray: 5 5; }
+.nomo .hit-path { fill: none; stroke: transparent; stroke-width: 44; cursor: grab; pointer-events: stroke; }
+.nomo.curved .tick-label { paint-order: stroke; stroke: var(--sheet); stroke-width: 4px; stroke-linejoin: round; }
+.nomo .band { fill: var(--ink); stroke: none; opacity: 0.3; }
+@media (max-width: 600px) { .nomo.curved .tick-label { font-size: 20px; } }
