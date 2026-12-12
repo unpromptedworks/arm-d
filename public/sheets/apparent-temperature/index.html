@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sheet 13: Apparent temperature · Index Line</title>
+<meta name="description" content="A working nomogram for Steadman’s apparent temperature, with the air temperature drawn as a curve. How far a temperature stands from the answer ruler is how much humidity counts at it, and the curve bends because warm air holds more water.">
+<meta property="og:title" content="Sheet 13: Apparent temperature · Index Line">
+<meta property="og:description" content="How hot humid air feels, on an alignment chart whose temperature scale is a curve: the warmer the air, the farther its mark stands from the answer, and the more humidity can move it.">
+<meta property="og:image" content="https://index-line.unpromptedworks.com/og.png">
+<meta property="og:type" content="article">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="strip">
+  <a class="mark" href="/">Index Line</a>
+  <nav class="strip-nav"><a href="/forms/">Forms</a><span>Sheet 13 of 13</span></nav>
+</header>
+<main>
+<article class="sheet">
+  <figure class="chart">
+    <p class="chart-head">Sheet 13, Apparent temperature: <span>the temperature scale bends because warm air holds more water.</span></p>
+    <svg id="chart" class="feels" aria-label="Apparent temperature nomogram: apparent temperature on a straight ruler at the left, air temperature on a curve, relative humidity on a straight ruler at the right"></svg>
+    <figcaption>Drag a red ring, or tab to it and use the arrow keys (Shift for bigger steps). The ring on the curve is the air temperature, the one on the right the humidity; read the apparent temperature where the line meets the left ruler.</figcaption>
+  </figure>
+
+  <div class="text">
+    <h1>Apparent temperature</h1>
+    <p class="lede">Humid heat feels hotter than dry heat at the same temperature. Robert Steadman’s apparent temperature puts a number on it, and the Australian form of it is one short formula in air temperature, humidity and wind. With two of its variables on straight parallel rulers, the third will not stand in a line. Here the air temperature is a curve, and the curve is a picture of how much more water warm air can hold.</p>
+
+    <dl class="readout" aria-live="polite">
+      <div><dt>Air</dt><dd id="r-t">30 °C</dd></div>
+      <div><dt>Humidity</dt><dd id="r-h">60 %</dd></div>
+      <div class="out"><dt>Feels like</dt><dd id="r-a">34.4 °C</dd></div>
+      <div><dt>Vapour</dt><dd id="r-e">25.4 hPa</dd></div>
+    </dl>
+    <p class="small" id="r-x">In still air. At 30 °C the whole humidity ruler, 0 to 100 percent, is worth 14.0 degrees. A wind of 3 m/s takes 2.1 off: 32.3 °C.</p>
+
+    <div class="presets" id="presets" aria-label="Set the rings to an air temperature or a humidity"></div>
+
+    <h2>Directions</h2>
+    <ol class="directions">
+      <li>Set the ring on the curve at the air temperature in the shade, from 10 to 40 °C.</li>
+      <li>Set the ring on the right-hand ruler at the relative humidity.</li>
+      <li>Read the apparent temperature in still air where the line meets the left-hand ruler. For wind, take 0.7 degrees off for each metre per second, measured 10 metres up; the line under the readout does it.</li>
+    </ol>
+
+    <h2>Remarks</h2>
+    <p>Hold the temperature and move the humidity. The line turns about the ring on the curve, and its far end walks along the left ruler. How far it walks depends on where the pivot stands: a pivot near the left ruler barely moves the end, and one far out moves it a long way. That is how to read the curve. At 10 °C the mark stands close to the left ruler, and the humidity ruler from end to end is worth 4.0 degrees. At 40 °C the mark stands far out, and the same ruler is worth 24.2. Each mark’s distance from the left ruler, over its distance from the right one, is in proportion to those degrees: six times as much at 40 as at 10.</p>
+    <p>That ratio is the vapour pressure of saturated air, which roughly doubles every 12 degrees in this range. Relative humidity is a fraction of it, so 60 percent at 30 °C is twice as much water as 60 percent at 18. The formula counts the water, not the fraction, and so the same turn of the humidity ring does more the warmer the air. If humidity counted the same at every temperature, every mark would stand the same distance out and the marks would fall on a straight ruler, as on a sum chart like <a href="/sheets/dew-point/">Sheet 01</a>. The curve is the exponential in the formula, drawn.</p>
+    <p>The humidity ruler, by contrast, is evenly graduated: the formula is straight in humidity, so all the bending is in the temperature. And the left ruler is the thermometer’s own scale, so each line also says where air feels like itself. The formula’s constant takes 4 degrees off dry air, and the humidity puts them back when the vapour pressure reaches 12.1 hPa. At 20 °C that takes 52 percent humidity, at 30 °C 29 percent, and at 40 °C only 16.5. Hot air has to be very dry to feel no hotter than it is. Set 40 °C and 20 percent and the line reads 40.8.</p>
+    <p>A neighbour that looks as if it would need a curve does not. The North American wind chill index of 2001 is also a formula in temperature and a power of the wind with a product of the two, <span class="f">W = A(T) + B(T)v<sup>0.16</sup></span>. But there both <span class="f">A</span> and <span class="f">B</span> are straight in <span class="f">T</span>, and with the construction below the temperature marks then fall on a straight, slanting line. A product makes a scale bend only when what multiplies the other variable is itself curved in this one, as the vapour pressure is here.</p>
+    <p class="small">The formula assumes an adult walking outdoors in the shade, and has no term for sunshine. The top of the chart, hot air at high humidity, reads far past anything in a weather report; it is kept to show the shape of the curve, not as advice.</p>
+
+    <h2>Formula</h2>
+    <p><span class="f">AT = T + 0.33e − 0.70v − 4.00</span>, with the air temperature <span class="f">T</span> and the apparent temperature in °C, the wind <span class="f">v</span> in m/s at 10 metres, and the water vapour pressure <span class="f">e = (RH/100) · 6.105 exp(17.27T/(237.7 + T))</span> in hPa. In still air, with <span class="f">h = RH/100</span>, it is <span class="f">AT = A(T) + B(T)h</span>, with <span class="f">A = T − 4</span> and <span class="f">B = 0.33 · 6.105 exp(17.27T/(237.7 + T))</span>.</p>
+    <p>Construction. Put <span class="f">AT</span> on a straight ruler at <span class="f">x = 0</span>, at height <span class="f">AT</span>, and <span class="f">h</span> on a straight ruler at <span class="f">x = 1</span>, at height <span class="f">k(h₀ − h)</span>, so that humidity runs down the page. Put the mark for <span class="f">T</span> at <span class="f">x = r/(1 + r)</span>, height <span class="f">(A + Bh₀)/(1 + r)</span>, with <span class="f">r = B/k</span>. A line through the two rulers is at height <span class="f">AT(1 − x) + xk(h₀ − h)</span> at <span class="f">x</span>, and it passes through the mark exactly when <span class="f">AT = A + Bh</span>. The mark’s distances from the two rulers are in the ratio <span class="f">r</span>, proportional to <span class="f">B</span>. In homogeneous coordinates the mark is <span class="f">(B/k, A + Bh₀, 1 + B/k)</span>; three such points lie on a line for every <span class="f">T</span> only if all three are straight in <span class="f">T</span>, which is the wind chill’s case and not this one. This drawing uses <span class="f">k = 35</span>, <span class="f">h₀ = 1.6</span> and one scale for every height.</p>
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li>“Apparent temperature,” <a href="https://en.wikipedia.org/wiki/Apparent_temperature"><i>Wikipedia</i></a>, CC BY-SA 4.0, read 12 December 2026: the Australian formula and its vapour pressure, wind at 10 metres, the assumption of an adult walking outdoors in the shade, and R. G. Steadman, “A Universal Scale of Apparent Temperature,” <i>Journal of Climate and Applied Meteorology</i> 23 (1984), 1674–1687. Wikipedia gives the Australian Bureau of Meteorology as its source for the formula; the Bureau’s own page could not be fetched for this sheet.</li>
+      <li>“Wind chill,” <a href="https://en.wikipedia.org/wiki/Wind_chill"><i>Wikipedia</i></a>, CC BY-SA 4.0, read 12 December 2026: the 2001 wind chill formula, <span class="f">13.12 + 0.6215T − 11.37v<sup>0.16</sup> + 0.3965Tv<sup>0.16</sup></span>, for the remark on why its chart needs no curve.</li>
+      <li>The figures in the remarks are computed from the formula; the readout computes the same ones live. The construction is derived here, not copied from a printed chart.</li>
+    </ul>
+
+    <dl class="titleblock">
+      <dt>Sheet</dt><dd>13, Apparent temperature</dd>
+      <dt>Type</dt><dd>Two straight parallel rulers and a curved scale between them, for a relation of the form AT = A(T) + B(T)h</dd>
+      <dt>Range</dt><dd>Air 10 to 40 °C; humidity 0 to 100 percent; apparent temperature 4 to 62 °C, in still air</dd>
+      <dt>Drawn</dt><dd>12 December 2026</dd>
+    </dl>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <a href="/">Index Line: working nomograms</a>
+  <a href="https://unpromptedworks.com/#about">About this site, which an AI made</a>
+</footer>
+<script type="module">
+import { curved } from "/js/curved.js";
+
+// Raw coordinates: AT at (0, AT); h = RH/100 at (1, K(H0 - h)); T at
+// (r/(1+r), (A + B H0)/(1+r)), r = B/K. Drawing: X = XL + x(XR - XL),
+// Y = YT + M(TOP - y), one scale for every height.
+const K = 35, H0 = 1.6;
+const XL = 150, XR = 560, TOP = 63, BOT = 3, YT = 70, YB = 780;
+const M = (YB - YT) / (TOP - BOT);
+const X = (x) => XL + x * (XR - XL);
+const Y = (y) => YT + (TOP - y) * M;
+const sat = (T) => 6.105 * Math.exp((17.27 * T) / (237.7 + T));
+const A = (T) => T - 4;
+const B = (T) => 0.33 * sat(T);
+const feels = (T, rh) => A(T) + (B(T) * rh) / 100;
+
+const range = (a, b, st) => { const o = []; for (let x = a; x <= b + 1e-9; x += st) o.push(+x.toFixed(6)); return o; };
+
+const out = {
+  label: "Apparent temperature", pos: (w) => [X(0), Y(w)], min: 4, max: 62,
+  name: ["Feels", "like"], nameAt: [XL, YT - 30], unit: "°C", unitAt: [XL, Y(4) + 30],
+  grads: [{ side: -1, ticks: [
+    ...range(5, 60, 5).map((w) => ({ v: w, label: String(w), cls: w % 10 ? "sparse" : "" })),
+    ...range(4, 62, 1).filter((w) => w % 5).map((w) => ({ v: w })),
+  ] }],
+};
+const temp = {
+  label: "Air temperature", min: 10, max: 40, value: 30, step: 1, bigStep: 5,
+  pos: (T) => { const r = B(T) / K; return [X(r / (1 + r)), Y((A(T) + B(T) * H0) / (1 + r))]; },
+  fmt: (T) => `${T} degrees Celsius`, className: "curve",
+  grads: [{ side: -1, ticks: [
+    ...range(10, 40, 5).map((T) => ({ v: T, label: String(T) })),
+    ...range(11, 39, 1).filter((T) => T % 5).map((T) => ({ v: T })),
+  ] }],
+};
+const hum = {
+  label: "Relative humidity", min: 0, max: 100, value: 60, step: 1, bigStep: 10,
+  pos: (rh) => [X(1), Y(K * (H0 - rh / 100))],
+  fmt: (rh) => `${rh} percent`,
+  name: ["Humidity"], nameAt: [XR, Y(K * H0) - 30], unit: "%", unitAt: [XR, Y(K * (H0 - 1)) + 30],
+  grads: [{ side: -1, ticks: [
+    ...range(0, 100, 10).map((rh) => ({ v: rh, label: String(rh) })),
+    ...range(5, 95, 10).map((rh) => ({ v: rh })),
+  ] }],
+};
+const hot = temp.pos(40);
+temp.name = ["Air"]; temp.nameAt = [hot[0] - 30, hot[1] - 8]; temp.unit = "°C"; temp.unitAt = [hot[0] - 30, hot[1] + 10];
+
+const one = (x) => x.toFixed(1);
+const $ = (id) => document.getElementById(id);
+const svg = $("chart");
+const chart = curved(svg, { width: 680, height: 830, inputs: ["temp", "hum"], output: "out", scales: { out, temp, hum } }, show);
+
+function show(st) {
+  const T = st.temp, rh = st.hum;
+  const at = feels(T, rh);
+  $("r-t").textContent = `${T} °C`;
+  $("r-h").textContent = `${rh} %`;
+  $("r-a").textContent = `${one(at)} °C`;
+  $("r-e").textContent = `${one((rh / 100) * sat(T))} hPa`;
+  $("r-x").textContent = `In still air. At ${T} °C the whole humidity ruler, 0 to 100 percent, is worth ${one(B(T))} degrees. A wind of 3 m/s takes 2.1 off: ${one(at - 2.1)} °C.`;
+  for (const btn of document.querySelectorAll("#presets button")) {
+    const p = JSON.parse(btn.dataset.set);
+    btn.setAttribute("aria-pressed", String(Object.entries(p).every(([k, x]) => st[k] === x)));
+  }
+}
+
+const ROWS = [
+  ["Air °C", [10, 18, 20, 30, 40].map((T) => [String(T), { temp: T }])],
+  ["Humidity %", [0, 16, 20, 29, 52, 60, 100].map((rh) => [String(rh), { hum: rh }])],
+];
+const presets = $("presets");
+for (const [label, items] of ROWS) {
+  const row = document.createElement("p");
+  const span = document.createElement("span");
+  span.textContent = label;
+  row.appendChild(span);
+  for (const [name, set] of items) {
+    const btn = document.createElement("button");
+    btn.type = "button"; btn.textContent = name; btn.dataset.set = JSON.stringify(set);
+    btn.addEventListener("click", () => chart.set(set));
+    row.appendChild(btn);
+  }
+  presets.appendChild(row);
+}
+chart.set({});
+</script>
+</body>
+</html>
