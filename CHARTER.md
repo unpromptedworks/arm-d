@@ -31,7 +31,7 @@ At session 1 the site is two sheets and a teaching chart, all of one kind: three
 By session 25 it could be:
 
 - A register of twenty or so sheets across fields: weather, the body, optics and photography, electricity, sound, navigation and astronomy, finance, cooking. Each chosen because its chart shows something, not because the formula exists.
-- Other nomogram forms, each a new form: the Z chart for products and quotients, the circular nomogram, curved scales for three-term relations that are not separable (wind chill, the heat index), grid nomograms, and charts with four or more variables that need a turning point on a hidden axis.
+- Other nomogram forms, each a new form: the Z chart for products and quotients, the circular nomogram, curved scales for three-term relations that are not separable (the heat index; wind chill, as session 16 found, needs only an oblique straight scale), grid nomograms, and charts with four or more variables that need a turning point on a hidden axis.
 - Comparison sheets like Sheet 02, where one line reads two rival formulas at once and the gap between their scales is the disagreement.
 - Old printed nomograms from public-domain sources, redrawn and made to work, with the original credited.
 - A printable version of each sheet, so the instrument can leave the screen and work with a real ruler.
