@@ -53,13 +53,14 @@ export function zchart(svg, cfg, onChange) {
     const g = el("g", { class: "scale" }, scales);
     const dir = side === "left" ? -1 : 1;
     const ys = [...sc.ticks.major, ...sc.ticks.minor].map(yOf);
-    const y0 = yOf(0);
+    // Zero of f stands at the scale's corner.
+    const y0 = side === "left" ? bottom : top;
     const yNear = side === "left" ? Math.max(...ys) : Math.min(...ys);
     el("line", { x1: x, x2: x, y1: y0, y2: yNear, class: "axis faint" }, g);
     el("line", { x1: x, x2: x, y1: Math.min(...ys), y2: Math.max(...ys), class: "axis" }, g);
     el("line", { x1: x, x2: x + dir * 12, y1: y0, y2: y0, class: "tick major" }, g);
     const z = el("text", { x: x + dir * 16, y: y0 + 4.5, class: "tick-label faint", "text-anchor": side === "left" ? "end" : "start" }, g);
-    z.textContent = "0";
+    z.textContent = sc.zeroLabel ?? "0";
     for (const v of sc.ticks.minor) {
       const y = yOf(v);
       el("line", { x1: x, x2: x + dir * 6, y1: y, y2: y, class: "tick minor" }, g);
@@ -68,7 +69,21 @@ export function zchart(svg, cfg, onChange) {
       const y = yOf(v);
       el("line", { x1: x, x2: x + dir * 12, y1: y, y2: y, class: "tick major" }, g);
       const t = el("text", { x: x + dir * 16, y: y + 4.5, class: "tick-label", "text-anchor": side === "left" ? "end" : "start" }, g);
-      t.textContent = (sc.fmt || String)(v);
+      t.textContent = (sc.tickFmt || sc.fmt || String)(v);
+    }
+    // A second graduation on the inner side (sc.inner): inner.to maps an
+    // inner value to this scale's value.
+    if (sc.inner) {
+      const I = sc.inner;
+      for (const [vals, len, cls] of [[I.ticks.minor, 5, "minor"], [I.ticks.major, 10, "major"]]) {
+        for (const v of vals) {
+          const y = yOf(I.to(v));
+          el("line", { x1: x, x2: x - dir * len, y1: y, y2: y, class: `tick inner ${cls}` }, g);
+          if (cls === "minor") continue;
+          const lab = el("text", { x: x - dir * 14, y: y + 4, class: "tick-label inner", "text-anchor": side === "left" ? "start" : "end" }, g);
+          lab.textContent = (I.fmt || String)(v);
+        }
+      }
     }
     // Names go at the far end from the zero corner.
     const ny0 = side === "left" ? top - 30 : bottom + 34;
@@ -112,9 +127,9 @@ export function zchart(svg, cfg, onChange) {
     }
     // Zero and infinity at the corners.
     const c0 = el("text", { x: xA + 14, y: bottom + 22, class: "tick-label faint", "text-anchor": "start" }, g);
-    c0.textContent = "0";
+    c0.textContent = D.zeroLabel ?? "0";
     const c1 = el("text", { x: xC - 14, y: top - 10, class: "tick-label faint", "text-anchor": "end" }, g);
-    c1.textContent = "∞";
+    c1.textContent = D.infLabel ?? "∞";
     // Names run along the empty lower stretch of the diagonal.
     const angle = (Math.atan2(dy, dx) * 180) / Math.PI;
     const name = (k, sign, text, cls) => {
@@ -174,8 +189,9 @@ export function zchart(svg, cfg, onChange) {
     }
     g.addEventListener("keydown", (evt) => {
       const big = evt.shiftKey ? 5 : 1;
-      // Up means up the page on both scales.
-      const up = fromTop ? -1 : 1;
+      // Up means up the page on both scales, whichever way f runs.
+      const rising = sc.f(sc.max) > sc.f(sc.min);
+      const up = (fromTop ? -1 : 1) * (rising ? 1 : -1);
       let v = state[key];
       if (evt.key === "ArrowUp" || evt.key === "ArrowRight") v += up * sc.step * big;
       else if (evt.key === "ArrowDown" || evt.key === "ArrowLeft") v -= up * sc.step * big;
@@ -215,5 +231,6 @@ export function zchart(svg, cfg, onChange) {
     if (onChange) onChange(a, c, k, pairs);
   }
   update();
-  return { set(a, c) { state.a = a; state.c = c; update(); } };
+  // The drawing's geometry, for a sheet that draws on top of the chart.
+  return { set(a, c) { state.a = a; state.c = c; update(); }, pt, nx, ny, xA, xC, top, bottom, yA, yC, scales };
 }

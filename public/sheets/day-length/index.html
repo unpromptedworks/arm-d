@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sheet 14: Length of day · Index Line</title>
+<meta name="description" content="A working Z chart for the length of the day. Lay a line from the sun’s distance from the equator to your latitude and read the hours of daylight, and see why every place has twelve at the equinox.">
+<meta property="og:title" content="Sheet 14: Length of day · Index Line">
+<meta property="og:description" content="A working Z chart for the length of the day. Lay a line from the sun’s distance from the equator to your latitude and read the hours of daylight, and see why every place has twelve at the equinox.">
+<meta property="og:image" content="https://index-line.unpromptedworks.com/og.png">
+<meta property="og:type" content="article">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="strip">
+  <a class="mark" href="/">Index Line</a>
+  <nav class="strip-nav"><a href="/forms/">Forms</a><span>Sheet 14 of 14</span></nav>
+</header>
+<main>
+<article class="sheet">
+  <figure class="chart">
+    <p class="chart-head">Sheet 14, Length of day: <span>at the equinox every line goes through one corner.</span></p>
+    <svg id="chart" aria-label="Z chart for the length of the day: the sun’s distance from the equator on the left, rising from the bottom corner and graduated by date; latitude on the right, falling from the pole at the top corner; hours of daylight on the diagonal, on its upper side when the sun is on your side of the equator and on its lower side when it is on the far side"></svg>
+    <figcaption>Drag a red ring, or tab to it and use the arrow keys. Shift moves five steps. The left scale has one tick for each day from the March equinox to the June solstice. The short ruler at the lower right is the top of the diagonal, from 18 to 24 hours, drawn eight times larger.</figcaption>
+  </figure>
+
+  <div class="text">
+    <h1>Length of day</h1>
+    <p class="lede">The hours from sunrise to sunset, from your latitude and the sun’s distance north or south of the equator on the day. The answer depends only on the product of two tangents, so the chart is a Z: two rulers that start at opposite corners, and a diagonal between them that runs from twelve hours to a day that does not end.</p>
+
+    <dl class="readout" aria-live="polite">
+      <div><dt>Latitude</dt><dd id="r-lat">52.0°</dd></div>
+      <div><dt>Sun</dt><dd id="r-dec">14.8°</dd></div>
+      <div class="out"><dt>Day, sun your side</dt><dd id="r-near">14 h 38 m</dd></div>
+      <div><dt>Day, far side</dt><dd id="r-far">9 h 22 m</dd></div>
+    </dl>
+    <p class="small" id="r-note"></p>
+
+    <div class="presets" aria-label="Presets">
+      <p><span>Sun on</span>
+        <button type="button" data-dec="0">Equinox</button>
+        <button type="button" data-date="120">1 May</button>
+        <button type="button" data-date="135">16 May</button>
+        <button type="button" data-dec="23.44">Solstice</button>
+      </p>
+      <p><span>Latitude</span>
+        <button type="button" data-lat="30">30°</button>
+        <button type="button" data-lat="40">40°</button>
+        <button type="button" data-lat="52">52°</button>
+        <button type="button" data-lat="60">60°</button>
+        <button type="button" data-lat="64">64°</button>
+        <button type="button" data-lat="66">66°</button>
+        <button type="button" data-lat="70">70°</button>
+      </p>
+    </div>
+
+    <h2>Directions</h2>
+    <ol class="directions">
+      <li>Set the left ring at the date. The dates printed run from the March equinox up to the June solstice; any other date sits on the same ruler at the same height as its mirror in that quarter, and the readout names all four dates that share a ring position. The figures inside the ruler are the sun’s distance from the equator in degrees.</li>
+      <li>Set the right ring at your latitude, north or south. This scale counts down the page: the pole is the top corner.</li>
+      <li>Read the hours of daylight where the line crosses the diagonal. Use its upper side when the sun is over your hemisphere (from March to September in the north, September to March in the south), its lower side when it is over the other one.</li>
+    </ol>
+
+    <h2>Remarks</h2>
+    <p>Set the sun at the equinox. The left ring drops into the bottom-left corner, and the line now swings about that corner: move the latitude anywhere and it still crosses the diagonal at the corner, at twelve hours. A calculator gives 12 h 0 m for every latitude on that day and leaves you to notice the pattern. The chart shows its cause. Day length depends on the product <span class="f">tan φ × tan δ</span>, and a product with one factor at zero is zero whatever the other is; on a Z chart that zero is a corner, and every line through it reads the same.</p>
+    <p>Now look at the dates. The left ruler has one tick for each day of the spring quarter. At the bottom they stand apart, about 0.4 degrees of the sun’s travel each; at the top they close up into a solid block, the last week before 21 June taking less ruler than one day in March. That block is the solstice, from the Latin for the sun standing still. Tick spacing is how fast the answer moves: at 52° the day lengthens by about four minutes a day in late March, by under a minute a day in the week before the solstice, and by a few seconds on the day itself. The equinox weeks are when the light changes fastest.</p>
+    <p>The diagonal crowds the other way. Twelve to sixteen hours take most of it; everything from sixteen to twenty-four is packed into a short stretch below the dark band. Packed ticks are hours that come cheaply, and they come near the polar circle. At the June solstice the geometric day is 18 h 29 m at 60°, 20 h 22 m at 64°, 21 h 7 m at 65° and 22 h 15 m at 66°: the last degree of latitude adds more than an hour.</p>
+    <p>Past 24 hours the diagonal does not stop. It runs on to infinity at the top corner, and the stretch beyond 24 is the dark band, where <span class="f">tan φ × tan δ</span> is greater than one and the formula has no answer: the sun does not set. Its edge is where <span class="f">φ = 90° − δ</span>. With the sun at its solstice height of 23.44°, that is 66.56°, the polar circle, and any latitude above it puts the line into the band. Read from the diagonal’s lower side, the same band is the polar night, a sun that does not rise.</p>
+    <p>The two sides of the diagonal are the same graduation turned over. The far-side figure is always 24 hours less the near-side one, because the sun’s path below the horizon on a summer day is the mirror of its path above it on the winter day with the same declination. At 52°, the December day of 7 h 30 m is the June night.</p>
+    <p class="small">The chart is the textbook geometry: the sun’s centre on a level horizon, with no air. Almanacs count from the sun’s upper edge and allow for refraction, which lifts the sun about 0.83 degrees at the horizon. That adds about 11 minutes to the equinox day at 52°, and with it the sun stays up all day at the June solstice from about 65.7°, not 66.56°. The readout gives both.</p>
+
+    <h2>Formula</h2>
+    <p>The sun’s hour angle at sunset is <span class="f">cos H = −tan φ tan δ</span>, for latitude <span class="f">φ</span> and solar declination <span class="f">δ</span> taken as positive on your side of the equator. The day lasts <span class="f">2H</span>, at 15 degrees an hour. With <span class="f">k = tan φ tan δ</span>, the day on the near side is <span class="f">12 h + (asin k)/7.5°</span> and on the far side 12 h less the same. The almanac figure uses <span class="f">cos H = (sin(−0.833°) − sin φ sin δ) / (cos φ cos δ)</span>.</p>
+    <p>Declination by date: <span class="f">δ = −asin[0.39779 cos(0.98565°(N + 10) + 1.914° sin(0.98565°(N − 2)))]</span>, with <span class="f">N</span> the days since the start of 1 January; good to about 0.2 degrees.</p>
+    <p>Construction: <span class="f">k = tan δ / cot φ</span>, a quotient, so the chart is the site’s Z chart (Sheet 05). The left ruler stands at height <span class="f">m₁ tan δ</span> above the bottom-left corner, the right at depth <span class="f">m₂ cot φ</span> below the top-right corner, and the line crosses the diagonal at the fraction <span class="f">t = k / (k + m₂/m₁)</span> from the bottom-left. Here <span class="f">m₂/m₁ = tan 23.44° / cot 20° = 0.158</span>, so 24 hours (<span class="f">k = 1</span>) stands at 0.86 of the diagonal and the last 0.14 is the polar band.</p>
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li>“Sunrise equation,” <a href="https://en.wikipedia.org/wiki/Sunrise_equation">Wikipedia</a>. The equation <span class="f">cos H = −tan φ tan δ</span>, that it neglects refraction and the size of the solar disc, the corrected form with a solar altitude of about −0.833°, and that there is no solution, a sun that does not set or does not rise, when <span class="f">|tan φ tan δ| &gt; 1</span>.</li>
+      <li>“Position of the Sun,” <a href="https://en.wikipedia.org/wiki/Position_of_the_Sun">Wikipedia</a>. The declination formula above, its error of under ±0.2°, and the obliquity of about 23.44°.</li>
+      <li>“Solstice,” <a href="https://en.wikipedia.org/wiki/Solstice">Wikipedia</a>. The word from Latin <i>sol</i>, sun, and <i>sistere</i>, to stand still.</li>
+      <li>Ron Doerfler, “The Art of Nomography II: Designing with Determinants,” <a href="https://deadreckonings.com/2008/01/09/the-art-of-nomography-ii-designing-with-determinants/">Dead Reckonings</a>, 9 January 2008. The Z chart for a quotient.</li>
+      <li>The day lengths, the minutes a day at 52°, the 65.7° almanac limit and the tick spacings are computed from the formulas above.</li>
+    </ul>
+
+    <dl class="titleblock">
+      <dt>Sheet</dt><dd>14, Length of day</dd>
+      <dt>Type</dt><dd>Z chart: two parallel scales and a diagonal, quotient form, left scale and diagonal each graduated twice</dd>
+      <dt>Range</dt><dd>Sun 0 to 23.44° from the equator; latitude 20 to 80°; day 0 to 24 h</dd>
+      <dt>Drawn</dt><dd>19 December 2026</dd>
+    </dl>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <a href="/">Index Line: working nomograms</a>
+  <a href="https://unpromptedworks.com/#about">About this site, which an AI made</a>
+</footer>
+<script type="module">
+import { zchart } from "/js/zchart.js";
+import { range } from "/js/nomogram.js";
+
+const R = Math.PI / 180;
+const EPS = 23.44;
+// Declination by day of year, N = 0 at the start of 1 January.
+const dec = (N) => -Math.asin(0.39779 * Math.cos(R * (0.98565 * (N + 10) + 1.914 * Math.sin(R * 0.98565 * (N - 2))))) / R;
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const LENGTHS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+const dateOf = (N) => {
+  let m = 0, d = Math.round(N);
+  while (d >= LENGTHS[m]) { d -= LENGTHS[m]; m = (m + 1) % 12; }
+  return `${d + 1} ${MONTHS[m]}`;
+};
+const N_EQ = 78, N_SOL = 171;   // 20 March and 21 June, as days since 1 January
+
+// Hours from k = tan(phi) tan(delta).
+const near = (k) => 12 + Math.asin(Math.min(1, k)) / R / 7.5;
+const hm = (h) => {
+  let H = Math.floor(h), M = Math.round((h - H) * 60);
+  if (M === 60) { H += 1; M = 0; }
+  return `${H} h ${M} m`;
+};
+const hLabel = (h) => {
+  const H = Math.floor(h + 1e-9), M = Math.round((h - H) * 60);
+  return M ? `${H}h${String(M).padStart(2, "0")}` : `${H}h`;
+};
+const kOf = (h) => Math.sin(R * 7.5 * (h - 12));
+
+// The date graduation: the spring quarter, one tick a day.
+const dateTicks = new Map();
+const major = [];
+for (const [N, label] of [[90, "1 Apr"], [104, "15 Apr"], [120, "1 May"], [134, "15 May"], [151, "1 Jun"], [N_SOL, "21 Jun"]]) {
+  const v = +dec(N).toFixed(6);
+  major.push(v);
+  dateTicks.set(v.toFixed(6), label);
+}
+const minor = range(N_EQ + 2, N_SOL, 1).map((N) => Math.max(0, +dec(N).toFixed(6)));
+
+const A = {
+  label: "Sun", unit: "date", min: 0, max: EPS, step: 0.1, value: 14.8,
+  f: (d) => Math.tan(d * R), inv: (u) => Math.atan(u) / R,
+  zeroLabel: "equinox",
+  tickFmt: (v) => dateTicks.get(v.toFixed(6)) ?? "",
+  fmt: (v) => `${v.toFixed(1)}°`,
+  ticks: { major: major.map((v) => Math.max(0, v)), minor },
+  inner: { to: (d) => d, fmt: (d) => `${d}°`, ticks: { major: [5, 10, 15, 20], minor: range(1, 23, 1) } },
+};
+const C = {
+  label: "Latitude", unit: "degrees N or S", min: 20, max: 80, hi: 20, step: 0.5, value: 52,
+  f: (p) => 1 / Math.tan(p * R), inv: (u) => Math.atan(1 / u) / R,
+  zeroLabel: "90° pole",
+  fmt: (v) => `${v}°`,
+  ticks: { major: range(20, 80, 5), minor: range(20, 80, 1) },
+};
+const nearH = [12 + 10 / 60, 12 + 20 / 60, 12.5, 13, 13.5, 14, 15, 16, 18, 20];
+const farH = [12 - 10 / 60, 12 - 20 / 60, 11.5, 11, 10.5, 10, 9, 8, 6, 4];
+const D = {
+  label: "", nameAt: 0.5, zeroLabel: "12h",
+  fmt: (k) => hLabel(near(k)),
+  ticks: {
+    major: nearH.map(kOf),
+    minor: [...range(12 + 5 / 60, 13, 5 / 60), ...range(13, 14, 0.25), ...range(14, 16, 0.5), 17, 19, 21, 22, 23].map(kOf),
+  },
+  inner: {
+    to: (h) => kOf(24 - h), fmt: hLabel,
+    ticks: { major: farH, minor: [...range(11, 12 - 5 / 60, 5 / 60), ...range(10, 11, 0.25), ...range(8, 10, 0.5), 7, 5, 3, 2, 1] },
+  },
+};
+
+function almanac(phi, d) {
+  const c = (Math.sin(-0.833 * R) - Math.sin(phi * R) * Math.sin(d * R)) / (Math.cos(phi * R) * Math.cos(d * R));
+  if (c <= -1) return 24;
+  if (c >= 1) return 0;
+  return (2 * Math.acos(c)) / R / 15;
+}
+// The four days of the year on which the sun stands d degrees from the equator.
+function datesAt(d) {
+  const out = { n: [], s: [] };
+  for (let N = 0; N < 365; N++) {
+    for (const [sign, list] of [[1, out.n], [-1, out.s]]) {
+      const a = dec(N) - sign * d, b = dec(N + 1) - sign * d;
+      if (a === 0 || a * b < 0) list.push(N + (Math.abs(a) < Math.abs(b) ? 0 : 1));
+    }
+  }
+  // At the solstice height the curve only touches d: take its turning day.
+  const days = Array.from({ length: 365 }, (_, N) => N);
+  if (!out.n.length) out.n.push(days.reduce((m, N) => (dec(N) > dec(m) ? N : m)));
+  if (!out.s.length) out.s.push(days.reduce((m, N) => (dec(N) < dec(m) ? N : m)));
+  return out;
+}
+const uniq = (list) => [...new Set(list.map(dateOf))];
+const and = (list) => list.length > 1 ? `${list.slice(0, -1).join(", ")} and ${list.at(-1)}` : list[0];
+
+const cur = { d: A.value, phi: C.value };
+let placeInset = () => {};
+const chart = zchart(document.getElementById("chart"), { width: 600, height: 880, top: 70, bottomPad: 90, xA: 120, xC: 480, A, C, D }, (d, phi, k) => {
+  cur.d = d; cur.phi = phi;
+  placeInset(k);
+  document.getElementById("r-lat").textContent = `${phi.toFixed(1)}°`;
+  document.getElementById("r-dec").textContent = `${d.toFixed(1)}°`;
+  const polar = k > 1;
+  document.getElementById("r-near").textContent = polar ? "24 h, no sunset" : hm(near(k));
+  document.getElementById("r-far").textContent = polar ? "0 h, no sunrise" : hm(24 - near(k));
+  const when = d < 0.05
+    ? "The sun is over the equator: the equinoxes, about 20 March and 22 September."
+    : d >= 23.4 ? "The sun is at its farthest from the equator: the solstices, about 21 June and 21 December."
+    : (() => { const w = datesAt(d); return `The sun is this far north about ${and(uniq(w.n))}, and this far south about ${and(uniq(w.s))}.`; })();
+  const a1 = almanac(phi, d), a2 = almanac(phi, -d);
+  document.getElementById("r-note").textContent =
+    `${when} As almanacs count it, from the sun’s upper edge with refraction: ${a1 >= 24 ? "24 h (no sunset)" : hm(a1)} on the near side, ${a2 <= 0 ? "0 h (no sunrise)" : hm(a2)} on the far side.`;
+});
+
+// The polar band beyond k = 1, and its words.
+{
+  const NS = "http://www.w3.org/2000/svg";
+  const g = document.createElementNS(NS, "g");
+  chart.scales.appendChild(g);
+  const [x1, y1] = chart.pt(1);
+  const x2 = chart.xC, y2 = chart.top;
+  const w = 7, { nx, ny } = chart;
+  const band = document.createElementNS(NS, "polygon");
+  band.setAttribute("points", [[x1 + nx * w, y1 + ny * w], [x2 + nx * w, y2 + ny * w], [x2 - nx * w, y2 - ny * w], [x1 - nx * w, y1 - ny * w]].map((p) => p.join(",")).join(" "));
+  band.setAttribute("class", "band polar");
+  g.appendChild(band);
+  const angle = (Math.atan2(y2 - y1, x2 - x1) * 180) / Math.PI;
+  const words = [[1, "24 h · no sunset"]];
+  const [mx, my] = [(x1 + x2) / 2, (y1 + y2) / 2];
+  for (const [sign, text] of words) {
+    const t = document.createElementNS(NS, "text");
+    const x = mx + sign * nx * 14, y = my + sign * ny * 14;
+    t.setAttribute("x", x); t.setAttribute("y", y);
+    t.setAttribute("text-anchor", "middle");
+    t.setAttribute("dominant-baseline", sign > 0 ? "auto" : "hanging");
+    t.setAttribute("transform", `rotate(${angle} ${x} ${y})`);
+    t.setAttribute("class", "band-label");
+    t.textContent = text;
+    g.appendChild(t);
+  }
+  // Side names for the diagonal, in the empty triangles either side of it.
+  for (const [x, y, anchor, lines] of [
+    [chart.xA + 30, chart.top + 150, "start", ["Day, sun on", "your side", "of the equator"]],
+    [chart.xA + 140, chart.bottom - 170, "start", ["Day, sun on", "the far side", "of the equator"]],
+  ]) {
+    const t = document.createElementNS(NS, "text");
+    t.setAttribute("x", x); t.setAttribute("y", y);
+    t.setAttribute("text-anchor", anchor);
+    t.setAttribute("class", "scale-name side-name");
+    lines.forEach((line, i) => {
+      const s = document.createElementNS(NS, "tspan");
+      s.setAttribute("x", x); s.setAttribute("dy", i ? "1.15em" : "0");
+      s.textContent = line;
+      t.appendChild(s);
+    });
+    g.appendChild(t);
+  }
+}
+
+// A magnified copy of the diagonal's crowded top, from 18 h to 24 h.
+// The diagonal is graduated by t = k / (k + s); here the same t is
+// stretched eight times onto a vertical ruler.
+{
+  const NS = "http://www.w3.org/2000/svg";
+  const mk = (name, attrs, parent) => {
+    const n = document.createElementNS(NS, name);
+    for (const [key, v] of Object.entries(attrs)) n.setAttribute(key, v);
+    parent.appendChild(n);
+    return n;
+  };
+  const g = mk("g", { class: "scale inset" }, chart.scales);
+  const tOf = (k) => { const [x] = chart.pt(k); return (x - chart.xA) / (chart.xC - chart.xA); };
+  const t0 = tOf(kOf(18)), t1 = tOf(1);
+  const X = 415, Y0 = 760, Y1 = Y0 - 8 * (t1 - t0) * Math.hypot(chart.xC - chart.xA, chart.bottom - chart.top);
+  const yOf = (h) => Y0 - ((tOf(kOf(h)) - t0) / (t1 - t0)) * (Y0 - Y1);
+  mk("line", { x1: X, x2: X, y1: Y0, y2: Y1, class: "axis" }, g);
+  mk("rect", { x: X - 7, y: Y1 - 34, width: 14, height: 34, class: "band polar" }, g);
+  for (let h = 18; h <= 24; h += 0.25) {
+    const major = Number.isInteger(h);
+    const y = yOf(h);
+    mk("line", { x1: X, x2: X - (major ? 12 : 5), y1: y, y2: y, class: `tick ${major ? "major" : "minor"}` }, g);
+    mk("line", { x1: X, x2: X + (major ? 10 : 4), y1: y, y2: y, class: `tick inner ${major ? "major" : "minor"}` }, g);
+    if (!major || h === 23) continue;
+    mk("text", { x: X - 16, y: y + 4.5, class: "tick-label", "text-anchor": "end" }, g).textContent = `${h}h`;
+    mk("text", { x: X + 14, y: y + 4, class: "tick-label inner", "text-anchor": "start" }, g).textContent = `${24 - h}h`;
+  }
+  const head = mk("text", { x: X, y: Y1 - 46, class: "scale-name side-name", "text-anchor": "middle" }, g);
+  head.textContent = "18 h to 24 h, ×8";
+
+  const dot = mk("circle", { r: 4.5, class: "cross", cx: X, cy: Y0 }, g);
+  placeInset = (k) => {
+    const h = k >= 1 ? null : near(k);
+    const show = k >= 1 || h >= 18;
+    dot.style.display = show ? "" : "none";
+    if (show) dot.setAttribute("cy", k >= 1 ? Y1 - 17 : yOf(h));
+  };
+}
+
+for (const b of document.querySelectorAll(".presets button")) {
+  b.addEventListener("click", () => {
+    if (b.dataset.lat) { cur.phi = +b.dataset.lat; }
+    if (b.dataset.dec) { cur.d = +b.dataset.dec; }
+    if (b.dataset.date) { cur.d = Math.round(dec(+b.dataset.date) * 10) / 10; }
+    chart.set(cur.d, cur.phi);
+  });
+}
+chart.set(cur.d, cur.phi);
+</script>
+</body>
+</html>

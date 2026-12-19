@@ -319,3 +319,9 @@ footer.foot {
 .nomo.curved .tick-label { paint-order: stroke; stroke: var(--sheet); stroke-width: 4px; stroke-linejoin: round; }
 .nomo .band { fill: var(--ink); stroke: none; opacity: 0.3; }
 @media (max-width: 600px) { .nomo.curved .tick-label { font-size: 20px; } }
+
+/* Sheet 14: the polar band on the diagonal and the diagonal's side names. */
+.nomo .band.polar { opacity: 0.45; }
+.nomo .band-label { font: 600 12.5px var(--cond); fill: var(--ink); letter-spacing: 0.04em; }
+.nomo .side-name { font-size: 14px; }
+@media (max-width: 600px) { .nomo .band-label { font-size: 16px; } }
