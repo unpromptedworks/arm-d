@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sheet 15: Speed from a trackway · Index Line</title>
+<meta name="description" content="A working nomogram for how fast a dinosaur was going, from the stride of its fossil trackway and the height of its hip. The hip ruler runs upside down, and the walk, trot and run bands slide with it.">
+<meta property="og:title" content="Sheet 15: Speed from a trackway · Index Line">
+<meta property="og:description" content="A working nomogram for how fast a dinosaur was going, from the stride of its fossil trackway and the height of its hip. The hip ruler runs upside down, and the walk, trot and run bands slide with it.">
+<meta property="og:image" content="https://index-line.unpromptedworks.com/og.png">
+<meta property="og:type" content="article">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="strip">
+  <a class="mark" href="/">Index Line</a>
+  <nav class="strip-nav"><a href="/forms/">Forms</a><span>Sheet 15 of 15</span></nav>
+</header>
+<main>
+<article class="sheet">
+  <figure class="chart">
+    <p class="chart-head">Sheet 15, Speed from a trackway: <span>the same stride is slower on longer legs.</span></p>
+    <svg id="chart" aria-label="Trackway speed nomogram: stride length on the left with walk, trot and run bands, hip height on the right running downward, speed in the middle"></svg>
+    <figcaption>Drag a red ring, or tab to it and use the arrow keys. Shift moves ten steps. The bands beside the stride ruler belong to the hip height that is set, and move when it does.</figcaption>
+  </figure>
+
+  <div class="text">
+    <h1>Speed from a trackway</h1>
+    <p class="lede">How fast an animal was moving when it left a line of footprints, from two lengths: its stride, which the rock keeps, and the height of its hip, which has to be guessed from the size of a footprint. The method is R. McNeill Alexander’s, from 1976, and it is how the speeds of dinosaurs are estimated.</p>
+
+    <dl class="readout" aria-live="polite">
+      <div><dt>Stride</dt><dd id="r-s">3.0 m</dd></div>
+      <div><dt>Hip</dt><dd id="r-h">1.96 m</dd></div>
+      <div class="out"><dt>Speed</dt><dd id="r-v">2.2 m/s</dd></div>
+      <div><dt>In km/h</dt><dd id="r-kmh">8.0 km/h</dd></div>
+    </dl>
+    <p class="small" id="r-note">Stride 1.53 hip heights: a walk.</p>
+
+    <div class="presets" id="presets" aria-label="Set the hip height to a track-maker, or the stride to a gait"></div>
+
+    <h2>Directions</h2>
+    <ol class="directions">
+      <li>Set the left ring at the stride: the distance from one print of a foot to the next print of the same foot, in metres.</li>
+      <li>Set the right ring at the height of the hip. From a footprint alone, take about four to six times the footprint’s length, as the remarks explain, or press a track-maker above. Note that this ruler runs downward: the tallest animals are at its foot.</li>
+      <li>Read the speed where the line crosses the middle scale, in metres a second on the right and kilometres an hour on the left.</li>
+      <li>Look at where the left ring sits among the bands beside the stride ruler: walk, trot or run, for an animal of the hip height you set.</li>
+    </ol>
+
+    <h2>Remarks</h2>
+    <p>Look first at the right-hand ruler. It runs the wrong way, 0.25 metres at the top and 5 metres at the foot, as the period ruler on <a href="/sheets/mass-from-orbit/">Sheet 09</a> and the weight ruler on <a href="/sheets/boiled-egg/">Sheet 10</a> do, and for the same reason: a minus sign. Speed rises with the stride and falls with the hip height, so to draw it with one straight line the hip ruler has to be turned over. Leave the stride at 3 metres and press the three track-makers in turn. An animal with its hip at 0.9 metres that takes 3-metre strides is running at 5.5 metres a second. A large theropod at 1.96 metres, with the same stride, is walking at 2.2. A sauropod with its hip at 3.2 metres is ambling at 1.3. A stride means nothing until you know the length of the leg that made it.</p>
+    <p>Then look at where the speed scale stands: nearer the hip ruler than the stride ruler, because the stride counts for more. In Alexander’s formula the stride is raised to the power 1.67 and the hip height to −1.17, so a 10 percent longer stride means 17 percent more speed, while a 10 percent taller animal at the same stride is 11 percent slower. The two errors a reader can make, in measuring the stride and in guessing the hip, do not cost the same.</p>
+    <p>Now the bands. Alexander noted that living mammals change from a walk to a run or trot when the stride reaches about twice the hip height, and later work set the change to a full run at 2.9 hip heights. Those are ratios, so the bands are not printed on the stride ruler; they are drawn from the hip ring, and they slide when it moves. Press each track-maker in turn, and after each one press “Trot begins, 2.0 h”. The left ring lands on the band’s edge each time, and the speed at which the trot begins grows: 2.4 metres a second for the small theropod, 3.5 for the large one, 4.5 for the sauropod. The speed at the edge of a gait goes as the square root of the hip height, 2.49√h at the trot and 4.63√h at the run. That is the idea under the whole method, dynamic similarity: animals of different sizes move alike when the Froude number, speed squared over gravity times hip height, is the same. On this chart it works out at 0.63 where the trot begins and 2.2 where the run begins, whatever the animal.</p>
+    <p>The bands also say what most trackways are. The trails measured at the Peninsula Nueva site in Patagonia all have strides under twice the hip height, and their makers were walking, at 0.5 to 2.6 metres a second. Mazzetta and Blanco, who measured them, call that “consistent with most of the known dinosaur trails”. Press “Walk, 1.5 h” with each track-maker and the readout gives 1.5, 2.2 and 2.8 metres a second, much the same range. Footprints are left in mud at the edge of water, where an animal walks, and a trackway gives the speed of that walk, not the animal’s top speed.</p>
+    <p class="small">The weak point is the hip. It is never measured, only estimated from the footprint: about 4.5 times the footprint length for a small theropod, 4.9 for a large one, 4.0 for a sauropod and 5.9 for a large ornithopod, in the ratios Mazzetta and Blanco use. Guess the hip 20 percent too high and the speed comes out 19 percent too low. The formula itself is a fit to living animals on firm ground. In 2025 a test with guineafowl walking on mud found it gave about twice the speed the birds were measured at, so the speeds on this chart, for tracks left in mud, may be high. The chart reads the fit, not the animal.</p>
+
+    <h2>Formula</h2>
+    <p><span class="f">v = 0.25 g<sup>0.5</sup> s<sup>1.67</sup> h<sup>−1.17</sup></span>, with the stride <span class="f">s</span> and the hip height <span class="f">h</span> in metres and the speed <span class="f">v</span> in metres a second; with <span class="f">g</span> = 9.81 m/s² the constant is 0.783. The three rulers are <span class="f">log s</span>, <span class="f">−log h</span> and <span class="f">log v</span>, weighted 1.67 and 1.17, so the speed scale stands 1.17 parts from the stride ruler for every 1.67 parts from the hip ruler, scaled by how much paper each decade takes. Written as <span class="f">v = 0.25 √(gh) (s/h)<sup>1.67</sup></span>, the formula splits into a size, <span class="f">√(gh)</span>, and a gait, the relative stride <span class="f">s/h</span>; the Froude number is <span class="f">v²/gh = 0.0625 (s/h)<sup>3.34</sup></span>. The bands are drawn at <span class="f">s = 2.0h</span> and <span class="f">s = 2.9h</span>. Kilometres an hour are metres a second times 3.6.</p>
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li>R. McNeill Alexander, “Estimates of speeds of dinosaurs,” <i>Nature</i> 261, 129–130 (1976), <a href="https://doi.org/10.1038/261129a0">doi:10.1038/261129a0</a>: the method, from stride length and hip height. the paper itself was not read for this sheet, and the formula and the walk-to-trot ratio of about 2.0 are as Mazzetta and Blanco report it.</li>
+      <li>Tash L. Prescott, Benjamin W. Griffin, Oliver E. Demuth, Stephen M. Gatesy, Jens N. Lallensack and Peter L. Falkingham, “Speed from fossil trackways: calculations not validated by extant birds on compliant substrates,” <i>Biology Letters</i> 21 (6), 20250191 (2025), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12187409/">PMC12187409</a>, CC BY 4.0: that for two guineafowl walking and running on mud, Alexander’s equation “typically predicts speeds from our trackways as approximately twice the measured speed,” most of all at low speed, with the caution that the result may hold only for that bird and that ground.</li>
+      <li>Gerardo V. Mazzetta and R. Ernesto Blanco, “Speeds of dinosaurs from the Albian-Cenomanian of Patagonia and sauropod stance and gait,” <i>Acta Palaeontologica Polonica</i> 46 (2), 235–246 (2001), <a href="https://www.app.pan.pl/archive/published/app46/app46-235.pdf">PDF</a>: the equation <span class="f">v = 0.25 g<sup>0.5</sup> s<sup>1.67</sup> h<sup>−1.17</sup></span> in metres and seconds; walk below 2.0, trot 2.0 to 2.9 and run above 2.9 hip heights (after Thulborn 1982 and Thulborn and Wade 1984); hip height as 4.5, 4.9, 4.0 and 5.9 footprint lengths for small and large theropods, sauropods and large ornithopods (after Thulborn 1989 and Alexander 1976); the Patagonian trackways’ speeds of 0.5 to 2.6 m/s, all at a walk; and that the method gives the speed of the trackway, not the top speed (after Coombs 1978).</li>
+      <li>The Open University, “The speed of extinct organisms,” <a href="https://www.open.edu/openlearn/nature-environment/natural-history/the-speed-extinct-organisms">OpenLearn</a>: that the hip height is “typically about four times the length of the footprint” when the track-maker is not known.</li>
+      <li>The footprint lengths of the three track-makers (20, 40 and 80 cm) are round examples, not measured prints. The figures in the remarks are computed from the formula above; the readout computes the same ones live.</li>
+    </ul>
+
+    <dl class="titleblock">
+      <dt>Sheet</dt><dd>15, Speed from a trackway</dd>
+      <dt>Type</dt><dd>Three parallel scales, sum form, logarithmic rulers, one ruler inverted, gait bands set from the hip ring, middle scale graduated twice</dd>
+      <dt>Range</dt><dd>Stride 0.4 to 16 metres; hip height 0.25 to 5 metres</dd>
+      <dt>Drawn</dt><dd>22 December 2026</dd>
+    </dl>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <a href="/">Index Line: working nomograms</a>
+  <a href="https://unpromptedworks.com/#about">About this site, which an AI made</a>
+</footer>
+<script type="module">
+import { nomogram } from "/js/nomogram.js";
+
+// Alexander (1976), as given by Mazzetta and Blanco (2001):
+// v = 0.25 g^0.5 s^1.67 h^-1.17, metres and seconds.
+const G = 9.81;
+const K = 0.25 * Math.sqrt(G);
+const lg = Math.log10;
+const speed = (s, h) => K * s ** 1.67 * h ** -1.17;
+const TROT = 2.0, RUN = 2.9;
+
+const fmtLen = (x) => (x < 10 ? String(+x.toFixed(2)) : String(Math.round(x)));
+const sig2 = (x) => (x < 0.1 ? x.toFixed(3) : x < 1 ? x.toFixed(2) : x < 10 ? x.toFixed(1) : String(Math.round(x)));
+
+// Stride ruler: values are log10 of metres.
+const sMajor = [0.4, 0.5, 0.6, 0.8, 1, 1.5, 2, 3, 4, 5, 6, 8, 10, 12, 16];
+const sMinor = [0.45, 0.7, 0.9, 1.2, 1.4, 1.6, 1.8, 2.5, 3.5, 4.5, 7, 9, 11, 14];
+// Hip ruler: values are -log10 of metres, so the tallest is at the foot.
+const hMajor = [0.25, 0.3, 0.4, 0.5, 0.6, 0.8, 1, 1.2, 1.5, 2, 2.5, 3, 4, 5];
+const hMinor = [0.35, 0.45, 0.7, 0.9, 1.1, 1.3, 1.4, 1.6, 1.8, 2.2, 2.8, 3.5, 4.5];
+const vMajor = [0.02, 0.05, 0.1, 0.2, 0.3, 0.5, 1, 2, 3, 5, 10, 20, 30, 50, 100, 200, 500];
+const vMinor = [0.025, 0.03, 0.04, 0.07, 0.15, 150, 300, 400, 0.4, 0.6, 0.7, 0.8, 0.9, 1.5, 2.5, 4, 6, 7, 8, 9, 15, 25, 40, 70];
+const kMajor = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500, 1000];
+const kMinor = [0.3, 0.4, 0.7, 1.5, 3, 4, 7, 15, 30, 40, 70, 150];
+
+const snapS = (v) => { const s = 10 ** v; return lg(s < 1 ? Math.round(s * 100) / 100 : s < 10 ? Math.round(s * 20) / 20 : Math.round(s * 5) / 5); };
+const snapH = (v) => { const h = 10 ** -v; return -lg(h < 1 ? Math.round(h * 100) / 100 : Math.round(h * 50) / 50); };
+
+let bandsFn = null;
+let cur = { s: 3, h: 1.96 };
+const svg = document.getElementById("chart");
+svg.classList.add("track");
+const chart = nomogram(svg, {
+  width: 600, height: 800, bottomPad: 72, xA: 130,
+  A: {
+    label: "Stride", unit: "metres", min: lg(0.4), max: lg(16), step: 0.004, value: lg(3),
+    f: (v) => v, snap: snapS, fmt: (v) => fmtLen(10 ** v),
+    ticks: { major: sMajor.map(lg), minor: sMinor.map(lg), sparse: [0.45, 0.6, 12].map(lg) },
+  },
+  C: {
+    label: "Hip height", unit: "metres", min: -lg(5), max: -lg(0.25), step: 0.004, value: -lg(1.96),
+    f: (v) => v, snap: snapH, fmt: (v) => fmtLen(10 ** -v),
+    ticks: { major: hMajor.map((h) => -lg(h)), minor: hMinor.map((h) => -lg(h)), sparse: [0.3, 1.2, 2.5].map((h) => -lg(h)) },
+  },
+  mids: [{
+    label: "Speed", unit: "m/s", g: lg, alpha: 1.67, beta: 1.17, gamma: lg(K),
+    min: 1e-3, max: 1e4, side: "right",
+    ticks: { major: vMajor, minor: vMinor, sparse: [0.05, 0.3, 3, 30, 200] },
+    inner: { label: "km/h", to: (k) => k / 3.6, ticks: { major: kMajor, minor: kMinor } },
+  }],
+}, show);
+
+// Gait bands beside the stride ruler, drawn from the hip ring.
+const NS = "http://www.w3.org/2000/svg";
+const mk = (name, attrs) => { const n = document.createElementNS(NS, name); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); return n; };
+const gait = mk("g", { class: "gait" });
+svg.insertBefore(gait, chart.line);
+const yTop = chart.posA(lg(16)), yBot = chart.posA(lg(0.4));
+const bx = chart.xA + 3, bw = 9;
+const trotRect = mk("rect", { class: "band", x: bx, width: bw });
+const runRect = mk("rect", { class: "band run", x: bx, width: bw });
+const labels = ["walk", "trot", "run"].map((t) => { const n = mk("text", { class: "band-label", x: bx + bw + 4 }); n.textContent = t; return n; });
+gait.append(trotRect, runRect, ...labels);
+
+function bands(h) {
+  const clampY = (y) => Math.max(yTop, Math.min(yBot, y));
+  const y2 = clampY(chart.posA(lg(TROT * h)));
+  const y29 = clampY(chart.posA(lg(RUN * h)));
+  trotRect.setAttribute("y", y29); trotRect.setAttribute("height", Math.max(0, y2 - y29));
+  runRect.setAttribute("y", yTop); runRect.setAttribute("height", Math.max(0, y29 - yTop));
+  // Each name sits in its own stretch, when the stretch is on the ruler.
+  const place = (n, a, b) => {
+    const show = b - a > 14;
+    n.style.display = show ? "" : "none";
+    n.setAttribute("y", (a + b) / 2 + 4);
+  };
+  place(labels[0], y2, yBot);
+  place(labels[1], y29, y2);
+  place(labels[2], yTop, y29);
+}
+
+bandsFn = bands;
+
+// Presets: three track-makers (hip from footprint) and four gaits.
+const MAKERS = [
+  ["Small theropod, 20 cm foot", 0.2 * 4.5],
+  ["Large theropod, 40 cm foot", 0.4 * 4.9],
+  ["Sauropod, 80 cm foot", 0.8 * 4.0],
+];
+const GAITS = [["Walk, 1.5 h", 1.5], ["Trot begins, 2.0 h", 2.0], ["Run begins, 2.9 h", 2.9], ["Run, 3.5 h", 3.5]];
+const presets = document.getElementById("presets");
+const row = (head, items, fn) => {
+  const p = document.createElement("p");
+  const span = document.createElement("span"); span.textContent = head; p.appendChild(span);
+  for (const [name, x] of items) {
+    const b = document.createElement("button"); b.type = "button"; b.textContent = name;
+    b.addEventListener("click", () => fn(x)); p.appendChild(b);
+  }
+  presets.appendChild(p);
+};
+row("Track-maker", MAKERS, (h) => chart.set(lg(cur.s), -lg(h)));
+row("Gait", GAITS, (r) => chart.set(lg(Math.min(16, Math.max(0.4, r * cur.h))), -lg(cur.h)));
+
+function show(ls, nh) {
+  const s = 10 ** ls, h = 10 ** -nh;
+  cur = { s, h };
+  const v = speed(s, h), r = s / h, fr = v * v / (G * h);
+  bandsFn?.(h);
+  document.getElementById("r-s").textContent = `${fmtLen(s)} m`;
+  document.getElementById("r-h").textContent = `${fmtLen(h)} m`;
+  document.getElementById("r-v").textContent = `${sig2(v)} m/s`;
+  document.getElementById("r-kmh").textContent = `${sig2(v * 3.6)} km/h`;
+  const g = r < TROT - 1e-3 ? "a walk" : r < RUN - 1e-3 ? "a trot" : "a run";
+  document.getElementById("r-note").textContent =
+    `Stride ${r.toFixed(2)} hip heights: ${g}; Froude number ${fr < 10 ? fr.toFixed(2) : fr.toFixed(0)}. At this hip the trot begins at ${speed(TROT * h, h).toFixed(1)} m/s and the run at ${speed(RUN * h, h).toFixed(1)}.` +
+    (r > 4 ? " A stride this long for the hip is well past where the run begins; the formula, a fit to living animals, is being stretched." : "");
+}
+show(lg(3), -lg(1.96));
+</script>
+</body>
+</html>
