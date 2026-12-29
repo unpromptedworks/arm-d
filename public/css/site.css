@@ -325,3 +325,7 @@ footer.foot {
 .nomo .band-label { font: 600 12.5px var(--cond); fill: var(--ink); letter-spacing: 0.04em; }
 .nomo .side-name { font-size: 14px; }
 @media (max-width: 600px) { .nomo .band-label { font-size: 16px; } }
+
+/* Sheet 15: gait bands beside the stride ruler, set from the hip ring. */
+.nomo.track .band.run { opacity: 0.55; }
+.nomo.track .gait .band-label { font-style: italic; }
