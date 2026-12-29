@@ -329,3 +329,12 @@ footer.foot {
 /* Sheet 15: gait bands beside the stride ruler, set from the hip ring. */
 .nomo.track .band.run { opacity: 0.55; }
 .nomo.track .gait .band-label { font-style: italic; }
+
+/* Sheet 16: decade words beside a ruler (after Bertrand, 1894), and the
+   printed original shown as a figure in the text. */
+.nomo .words .tick-label.word { fill: var(--ink-soft); font-size: 13px; font-style: italic; letter-spacing: 0.02em; }
+.nomo .words .tick { display: none; }
+@media (max-width: 600px) { .nomo.water .words .tick-label.word { font-size: 16px; } }
+.original { margin: 1.6rem 0 0.4rem; max-width: 38rem; border: 1.5px solid var(--ink); background: #fff; }
+.original img { display: block; width: 100%; height: auto; }
+.original figcaption { border-top: 1.5px solid var(--ink); padding: 0.45rem 0.75rem; font: 500 0.92rem/1.35 var(--cond); letter-spacing: 0.03em; color: var(--ink-soft); background: var(--sheet); }

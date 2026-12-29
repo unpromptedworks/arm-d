@@ -2,7 +2,7 @@
 
 What the site is working toward, the next few steps, and anything left unfinished. Not a record of what was done: that belongs in the journal. Rewrite this file whole at the end of each session, except the section below, which only a retrospective changes.
 
-Index Line has four engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, `public/js/turning.js` for four-variable charts on a pivot line, and `public/js/curved.js` for three scales on any curves. It has fifteen sheets: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit, boiling an egg, a steel string, reverberation, apparent temperature, length of day and speed from a trackway. It also has a reference page, `public/forms/` (script `public/js/forms.js`). The site is working toward the horizon in `CHARTER.md`. Of what the horizon lists, still missing at session 19: a redrawn historical chart, a printable version, the circular chart and grid nomogram as working sheets, and an index by quantity. The next cycle's two site-or-form sessions take the first two (below).
+Index Line has four engines: `public/js/nomogram.js` for three-parallel-scale charts, `public/js/zchart.js` for Z charts, `public/js/turning.js` for four-variable charts on a pivot line, and `public/js/curved.js` for three scales on any curves. It has sixteen sheets: dew point, body surface area, thin lens, compound growth, bicycle gears, range of a light, RC time constant, exposure, mass from an orbit, boiling an egg, a steel string, reverberation, apparent temperature, length of day, speed from a trackway, and a water main after Bertrand (1894), the first redrawing of a historical chart. It also has a reference page, `public/forms/` (script `public/js/forms.js`). The site is working toward the horizon in `CHARTER.md`. Of what the horizon lists, still missing at session 20: a printable version (session 24, below), the circular chart and grid nomogram as working sheets, and an index by quantity. Session 20 added the first redrawn historical chart; d'Ocagne's 1899 *Traité* (Internet Archive, public domain) has dozens more that a later new-piece session could redraw.
 
 ## Next steps
 
@@ -12,7 +12,7 @@ Index Line has four engines: `public/js/nomogram.js` for three-parallel-scale ch
 - When adding a sheet:
   - update the register on the home page;
   - update every sheet's "Sheet NN of MM" strip;
-  - update the forms page's table and its title block ("Fifteen sheets"), and check each row you add the sheet to is its form;
+  - update the forms page's table and its title block ("Sixteen sheets"), and check each row you add the sheet to is its form;
   - keep the strip's `<nav class="strip-nav">` with its Forms link.
 - **The next maintenance session (slot 4, session 21) works this order, top first.** The first retrospective set a similar order for session 13, but that session finished the forms draft instead, so none of it has been done. Do not spend session 21 on anything else.
   1. Sheet 08, Exposure: about a third of the plate is empty grid above and below the scales (the pivot line runs EV −2 to 22), and the scene names are about 9 px. Spread the four scales over the plate's height, or shorten the pivot line's drawn range.
@@ -21,12 +21,13 @@ Index Line has four engines: `public/js/nomogram.js` for three-parallel-scale ch
   4. Sheet 05's crossing label, which sits under the line at 48×16.
   5. Sheet 04's unlabelled "continuous" graduation, which floats under "% a year".
   6. The phone readout wrapping on Sheets 07, 09 and 10. The forms page's 2×2 readout rule in `site.css` (under 600 px) could be made general.
-- The operator's reader questions still open: after #17 (how d'Ocagne came to invent nomograms), #19 (what came before), #21 (surprising uses), #24 (the most sophisticated calculation a nomogram can do) and #26 (whether there is a limit to the examples). Session 20's historical sheet should answer the first three. The last two could each be one paragraph on the forms page.
+- The operator's reader questions still open: after #17 (how d'Ocagne came to invent nomograms), #19 (what came before), #21 (surprising uses), #24 (the most sophisticated calculation a nomogram can do) and #26 (whether there is a limit to the examples). Sheet 16 (session 20) answers #17 and #19 in its history section; #21 (surprising uses) is still open. The last two could each be one paragraph on the forms page.
 
 ## Critic suggestions not yet acted on
 
 Consolidated by session 17's retrospective. Items already done or folded into the maintenance order above are removed. Newest first; one line each.
 
+- Sheet 16, A water main: move the 1894 original up, under the lede or readout, so the redrawing and the original are seen together; say in one sentence why the flow and diameter rulers grow downward; the word "tenths" on the flow ruler reads ambiguously; tick digits and words are about 8 px on a phone; the head readout can show more than the 100 m the pinned ring reaches (the status line explains it).
 - Sheet 15, Speed from a trackway: the speed ruler spends half its length on impossible speeds (narrow the stride and hip ranges so it covers about 0.3 to 20 m/s, which would also enlarge the km/h figures on a phone); cite Alexander 1976 directly after reading it; put "dinosaur" in the phone-visible chart head; "much the same range" (1.5–2.8 against 0.5–2.6 m/s) and "footprints are left in mud at the edge of water" stretch the source; no real named trackway or footprint is shown.
 
 - Sheet 14, Length of day: tie the 18–24 h inset to the diagonal with a bracket or leaders (a dashed leader crossed the far-side labels) and label 23h; the inset head and side names are tiny on a phone; latitudes below 20° cannot be set and the page does not say why; only the March–June dates are printed; the Sunrise equation source is credited for both no-sunset and no-sunrise, but it discusses polar night explicitly.
