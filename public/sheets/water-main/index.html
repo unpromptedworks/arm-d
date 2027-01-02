@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sheet 16: A water main, after Bertrand, 1894 · Index Line</title>
+<meta name="description" content="A redrawing, made to work, of one of the first large alignment charts: Commandant Bertrand's 1894 chart for water mains on Flamant's formula, with its pente in the middle, its decades written out in words, and a history of how the alignment chart came about.">
+<meta property="og:title" content="Sheet 16: A water main, after Bertrand, 1894 · Index Line">
+<meta property="og:description" content="A redrawing, made to work, of Commandant Bertrand's 1894 alignment chart for water mains on Flamant's formula, beside the printed original, with a history of how the alignment chart came about.">
+<meta property="og:image" content="https://index-line.unpromptedworks.com/og.png">
+<meta property="og:type" content="article">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+<header class="strip">
+  <a class="mark" href="/">Index Line</a>
+  <nav class="strip-nav"><a href="/forms/">Forms</a><span>Sheet 16 of 16</span></nav>
+</header>
+<main>
+<article class="sheet">
+  <figure class="chart">
+    <p class="chart-head">Sheet 16, A water main, after Bertrand, 1894: <span>the diameter moves the answer 2.7 times as far as the flow.</span></p>
+    <svg id="chart" class="water" aria-label="Water main nomogram after Bertrand: flow and diameter on the left, the slope of the hydraulic grade line on a pivot line in the middle, head loss and length on the right"></svg>
+    <figcaption>Drag a red ring, or tab to it and use the arrow keys (Shift for bigger steps). The first line runs from the flow through the diameter to the slope in the middle; the second turns about that point through the head loss and the length. Each decade is named in words, as Bertrand named his, so each tick carries one digit.</figcaption>
+  </figure>
+
+  <div class="text">
+    <h1>A water main, after Bertrand, 1894</h1>
+    <p class="lede">A redrawing. In 1894 an officer of the French army engineers, Commandant Bertrand, published a chart of twelve parallel scales for sizing water mains. Maurice d’Ocagne printed it in 1899 as figure 68 of his <i>Traité de nomographie</i>. This sheet keeps four of its scales and the one in the middle, the slope, and makes them move.</p>
+
+    <dl class="readout" aria-live="polite">
+      <div><dt>Flow</dt><dd id="r-q">20 L/s</dd></div>
+      <div><dt>Diameter</dt><dd id="r-d">150 mm</dd></div>
+      <div><dt>Length</dt><dd id="r-l">1 km</dd></div>
+      <div class="out"><dt>Head lost</dt><dd id="r-h">–</dd></div>
+    </dl>
+    <p class="small" id="r-v">–</p>
+
+    <div class="presets" id="presets" aria-label="Set the rings"></div>
+
+    <h2>Directions</h2>
+    <ol class="directions">
+      <li>Set the left ring at the flow the main must carry, in litres a second. The words beside the ruler say which decade you are in: “tens” and a 2 is twenty litres a second.</li>
+      <li>Set the second ring at the inside diameter of the pipe.</li>
+      <li>The first line ends on the middle ruler, the slope: how many metres of head the water loses on each metre of pipe. Bertrand called it the <i>pente</i>, and his chart named its decades as millionths, hundred-thousandths and so on, as this one does.</li>
+      <li>Set the length of the main on the right-hand ruler and read the head lost, the drop in pressure head from end to end, where the second line crosses the ruler between them. Or set the head you can afford to lose and read the length. Whichever you set last is held.</li>
+    </ol>
+
+    <h2>Remarks</h2>
+    <p>Before the chart, there were tables. Alfred Flamant, whose formula the chart draws, described them in 1891: Prony’s and Saint-Venant’s tables gave the loss for a given speed of water, and if what you knew was the flow and the loss you could afford, the diameter “can only be found by trial.” The chart has no direction. Lay a line through any two of flow, diameter and slope and it reads the third, so the engineer who knows the flow and the fall of the ground finds the pipe in one movement.</p>
+    <p>Now watch the pivot point. Flamant’s loss grows as the flow to the power 7/4 and falls as the diameter to the power 19/4, so a doubling of the diameter moves the pivot point <span id="r-ratio">2.7</span> times as far as a doubling of the flow: halving a pipe multiplies the loss by 27, doubling the flow multiplies it by 3.4. The rings show it before any arithmetic. Hold the flow at 20 litres a second and step the diameter from 150 to 125 millimetres, a sixth less: the slope goes from 12 to 29 metres a kilometre, 2.4 times as much. To do that with the flow alone you would have to raise it by two thirds, from 20 to 33.</p>
+    <p>The slope ruler is the one scale with no length on it. It is the fall of the hydraulic grade line, the thing an engineer lays against the fall of the ground, and the second half of the chart only multiplies it by the length. That half is the simplest chart there is, a product, and Bertrand built his whole drawing of twelve scales by chaining such halves, each pair of scales making a new one between them. D’Ocagne calls the device the composition of parallel scales and credits its statement to Bertrand’s memoir.</p>
+    <p>Then the words. On Bertrand’s scales each tick carries a single digit, and the decade is written once beside it in full: <i>Dizaines</i>, <i>Centaines</i>, <i>Millionièmes</i>. D’Ocagne called this an innovation. It is what lets twelve scales stand side by side on one page without the figures colliding, and this redrawing does the same: read the digit, then the word.</p>
+    <p>Last, the corners. A big flow in a small pipe sends the pivot point off the top of the drawing, and a trickle in a large one off the bottom. The readout gives the water’s speed; off the drawing it is many metres a second, or a few centimetres, neither of which a town main runs at. The rings can reach combinations the formula was never fitted to, and the drawing says so by running out.</p>
+    <p class="small">This redrawing departs from the original. Bertrand’s order of scales is not kept: his flow stands at one end and his length at the other, with his head loss fourth, and his chart has seven more scales (resistance, outlet, section, power, change of price, speed and velocity head), which a chart of five cannot hold. His coefficient is not known to this sheet, since d’Ocagne gives his equations without the constant; the sheet uses the coefficient Flamant proposed for pipes “slightly encrusted” after some time in service. For new, smooth pipe Flamant gave a coefficient a fifth lower, so every slope here would read 20 percent less.</p>
+
+    <figure class="original">
+      <img src="/sheets/water-main/bertrand-1894.jpg" width="930" height="555" alt="The printed original: twelve vertical scales with French headings, from Débit (flow) on the left through Perte de charge, Diamètre, Section, Puissance, Variation du prix and Pente to Vitesse, Hauteur due à u and Longueur on the right, with a shaded set of index lines crossing them.">
+      <figcaption>The original, as printed in d’Ocagne’s <i>Traité de nomographie</i> (1899), figure 68, reduced there by a little under a half and turned here to stand upright. Its middle scale, <i>Pente</i>, is this sheet’s pivot line. Scan by Google from a copy now at the Internet Archive; public domain.</figcaption>
+    </figure>
+
+    <h2>Where the alignment chart came from</h2>
+    <p>Engineers drew calculations before d’Ocagne. Léon Lalanne published a memoir on graphical tables in the <i>Annales des Ponts et Chaussées</i> in 1846. His charts were grids: one variable along each axis, the third as a family of lines across them, read where the lines meet. Such a chart looks like a draughtboard, in Greek <i>abax</i>, and Lalanne named it an <i>abaque</i>; d’Ocagne wrote that he had the derivation from Lalanne himself. Lalanne also found that a grid’s curves could be straightened by graduating the axes differently. A multiplication table drawn on plain axes needs hyperbolas; drawn on logarithmic axes, the hyperbolas become straight lines. That first “anamorphosis” is the step from which the alignment chart grew.</p>
+    <p>D’Ocagne’s step, made in a memoir of November 1884, was to turn such a chart inside out. Every point of a drawing can be exchanged for a line and every line for a point, so that lines through one point become points on one line; geometers call this duality. Applied to one of Lalanne’s charts of three families of straight lines, it gives three rows of marked points, and three lines that met on the old chart become three points in a row on the new. A reader no longer looks for where three lines cross; they lay a straightedge across three scales. D’Ocagne first called the method that of isopleth points, after Lalanne’s isopleth lines, and later settled on <i>points alignés</i>, aligned points. Points, he argued, are quicker to draw than families of lines and easier to read between.</p>
+    <p>Ten years later Bertrand’s chart shows what the method had become: a water-supply problem, worked by an army officer, with seven quantities related by four equations, on one sheet, with no trial and error. Fifteen years later d’Ocagne’s treatise of 1899 printed it among dozens of others, and in that book he still called every such drawing an <i>abaque</i>, Lalanne’s word; the word <i>nomogramme</i>, which he later preferred, came after.</p>
+
+    <h2>Formula</h2>
+    <p>Flamant (1891) proposed, for water mains in practice, <span class="f">DJ = 0.00092 ⁴√(U⁷/D)</span>, with <span class="f">D</span> the diameter in metres, <span class="f">U</span> the mean speed in metres a second and <span class="f">J</span> the loss of head per metre of pipe. With <span class="f">U = 4Q/πD²</span> for a flow <span class="f">Q</span> in cubic metres a second, this is <span class="f">J = 0.00092 (4/π)<sup>7/4</sup> Q<sup>7/4</sup> D<sup>−19/4</sup> ≈ 0.001404 Q<sup>7/4</sup> D<sup>−19/4</sup></span>, the exponents d’Ocagne gives for Bertrand’s chart. The head lost in a length <span class="f">l</span> is <span class="f">h = Jl</span>. In logarithms, <span class="f">log J = (7/4) log Q + [log 0.001404 − (19/4) log D] = log h − log l</span>: two sums, one for each half.</p>
+    <p>Construction. The pivot line runs six decades, from a millionth to one metre a metre, and the other four rulers are placed by the same rule as on Sheets 08, 11 and 12. The flow ruler’s decade is 7/4 of the pivot line’s and the diameter’s 19/4, each shortened by where the ruler stands; the length ruler runs the opposite way to the head-loss ruler, because a longer main at the same loss means a smaller slope.</p>
+
+    <h2>Sources</h2>
+    <ul class="sources">
+      <li>M. d’Ocagne, <a href="https://archive.org/details/traitdenomograp00ocaggoog"><i>Traité de nomographie</i></a> (Paris: Gauthier-Villars, 1899), Internet Archive scan, public domain. Section 71 (pp. 159–161) and figure 68: Bertrand’s chart, its scales, its equations with exponents 7/4 and 19/4, the flow scale graduated twice, the decades written in words, and the composition of parallel scales; Bertrand’s memoir is “Description et usage d’un abaque destiné à faciliter la solution des problèmes relatifs à la distribution des eaux,” <i>Revue du Génie militaire</i> 8 (1894), p. 475, which I have not read. Section 56 (pp. 123–124): the method first given in his memoir of November 1884, the names isopleth points and aligned points, and duality. The figure on this page is cropped from this scan.</li>
+      <li>M. d’Ocagne, <a href="https://www.numdam.org/item/MSM_1925__4__1_0/">“Esquisse d’ensemble de la nomographie,”</a> <i>Mémorial des sciences mathématiques</i> 4 (1925), Numdam: Lalanne’s word <i>abaque</i>, which d’Ocagne heard from Lalanne; Lalanne’s first anamorphosis, multiplication on logarithmic axes; the advantages of points over lines; Lalanne’s 1846 memoir in its bibliography.</li>
+      <li>A. Flamant, <a href="https://archive.org/details/mcaniqueappliqu00flamgoog"><i>Mécanique appliquée: hydraulique</i></a> (Paris, 1891), Internet Archive scan, public domain, pp. 150–151: the formula <span class="f">DJ = 0.00092 ⁴√(U⁷/D)</span>, the coefficient 0.00074 for smooth pipes and 0.00092 for slightly encrusted ones, and the remark on Prony’s, Saint-Venant’s and Darcy’s tables.</li>
+      <li>The figures in the remarks are computed from the formula; the readout computes the same ones live.</li>
+    </ul>
+
+    <dl class="titleblock">
+      <dt>Sheet</dt><dd>16, A water main, after Bertrand, 1894</dd>
+      <dt>Type</dt><dd>Redrawing. Four parallel scales and a graduated pivot line, two sum charts back to back, all rulers logarithmic</dd>
+      <dt>Range</dt><dd>Flow 0.5 to 500 L/s; diameter 50 to 600 mm; slope a millionth to 1; length 100 m to 10 km; head lost 1 cm to 100 m</dd>
+      <dt>Drawn</dt><dd>29 December 2026, after Bertrand, 1894</dd>
+    </dl>
+  </div>
+</article>
+</main>
+<footer class="foot">
+  <a href="/">Index Line: working nomograms</a>
+  <a href="https://unpromptedworks.com/#about">About this site, which an AI made</a>
+</footer>
+<script type="module">
+import { turning } from "/js/turning.js";
+
+// Every value is a whole number of steps of 1/U of a decade.
+//   flow:      U (7/4) log Q            (Q in m³/s)
+//   diameter:  U [log K − (19/4) log D] (D in m)
+//   pivot:     U log J                  (J in m per m)
+//   head lost: U log h                  (h in m)
+//   length:   −U log l                  (l in m)
+// and pivot = flow + diameter = head + length.
+const U = 400;
+const K = 0.00092 * (4 / Math.PI) ** 1.75;
+const lg = Math.log10;
+const qQ = (Ls) => Math.round(U * 1.75 * lg(Ls / 1000));
+const Qof = (q) => 1000 * 10 ** (q / (U * 1.75));
+const qD = (mm) => Math.round(U * (lg(K) - 4.75 * lg(mm / 1000)));
+const Dof = (q) => 1000 * 10 ** ((lg(K) - q / U) / 4.75);
+const qJ = (J) => Math.round(U * lg(J));
+const qH = (h) => Math.round(U * lg(h));
+const Hof = (q) => 10 ** (q / U);
+const qL = (l) => Math.round(-U * lg(l));
+const Lof = (q) => 10 ** (-q / U);
+
+// One digit a tick, the decade written once in words, as on Bertrand's chart.
+function decades(qOf, from, to, words, opts = {}) {
+  const ticks = [], names = [];
+  for (let e = from; e < to; e++) {
+    for (let m = 1; m <= 9; m++) {
+      const v = m * 10 ** e;
+      if (opts.lo && v < opts.lo - 1e-12) continue;
+      if (opts.hi && v > opts.hi + 1e-12) continue;
+      const lab = m === 1 || m === 2 || m === 5 ? String(m) : m === 3 ? "3" : undefined;
+      ticks.push(lab ? { q: qOf(v), label: lab, cls: m === 3 ? "sparse" : "" } : { q: qOf(v) });
+
+    }
+    const w = words[e - from];
+    const mid = Math.max(opts.lo ?? 0, Math.min(opts.hi ?? Infinity, 3 * 10 ** e));
+    if (w) names.push({ q: qOf(opts.wordAt?.[e - from] ?? mid), label: w, cls: "word" });
+  }
+  if (opts.end) ticks.push({ q: qOf(10 ** to), label: "10", cls: "" });
+  return { ticks, names };
+}
+
+const fq = decades((v) => qQ(v * 1000), -4, 0, ["tenths", "litres", "tens", "hundreds"], { lo: 0.0005, hi: 0.5, wordAt: [0.0007, 0.003, 0.03, 0.25] });
+const fd = decades((v) => qD(v * 1000), -2, 0, ["centimetres", "decimetres"], { lo: 0.05, hi: 0.6, wordAt: [0.07, 0.3] });
+const fj = decades(qJ, -6, 0, ["millionths", "hundred-thousandths", "ten-thousandths", "thousandths", "hundredths", "tenths"], { end: true });
+const fh = decades(qH, -2, 2, ["centimetres", "decimetres", "metres", "tens"], { end: true });
+const fl = decades(qL, 2, 4, ["hundreds", "kilometres"], { end: true });
+
+const A = {
+  label: "Flow", unit: "L/s", x: 70, min: qQ(0.5), max: qQ(500), value: qQ(20), bigStep: U / 4,
+  fmt: (q) => `${Qof(q).toPrecision(2)} litres a second`,
+  grads: [{ side: "right", ticks: fq.ticks }, { side: "left", className: "words", major: 0, minor: 0, ticks: fq.names }],
+};
+const B = {
+  label: "Diameter", unit: "mm", x: 186, min: qD(600), max: qD(50), value: qD(150), bigStep: U / 2,
+  fmt: (q) => `${Math.round(Dof(q))} millimetres`,
+  grads: [
+    { side: "right", ticks: [...fd.ticks, ...[55, 65, 75, 85, 95].map((mm) => ({ q: qD(mm) })), ...[125, 175, 250].map((mm) => ({ q: qD(mm) }))] },
+    { side: "left", className: "words", major: 0, minor: 0, ticks: fd.names },
+  ],
+};
+const P = {
+  label: "pivot line", name: ["Slope", "(pente)"], x: 352, min: qJ(1e-6), max: qJ(1), axisClass: "axis pivot-axis",
+  grads: [{ side: "right", className: "ev", major: 9, minor: 5, ticks: fj.ticks }, { side: "left", className: "words ev", major: 0, minor: 0, ticks: fj.names }],
+};
+const C = {
+  label: "Head lost", name: ["Head", "lost"], unit: "m", x: 428, min: qH(0.01), max: qH(100), value: qH(10), bigStep: U / 4,
+  fmt: (q) => `${Hof(q).toPrecision(2)} metres`,
+  grads: [{ side: "right", ticks: fh.ticks }, { side: "right", className: "words", major: 24, minor: 0, ticks: fh.names }],
+};
+const D = {
+  label: "Length", unit: "m", x: 580, min: qL(10000), max: qL(100), value: qL(1000), bigStep: U / 4,
+  fmt: (q) => `${Math.round(Lof(q))} metres`,
+  grads: [{ side: "right", ticks: fl.ticks }, { side: "right", className: "words", major: 24, minor: 0, ticks: fl.names }],
+};
+
+const fmtLen = (m) => (m >= 1000 ? `${+(m / 1000).toPrecision(3)} km` : `${+m.toPrecision(3)} m`);
+const fmtH = (h) => (h < 1 ? `${Math.round(h * 100)} cm` : `${+h.toPrecision(3)} m`);
+const fmtQ = (Ls) => `${+Ls.toPrecision(2)} L/s`;
+const $ = (id) => document.getElementById(id);
+let state = null;
+const svg = $("chart");
+const chart = turning(svg, { width: 680, height: 860, top: 76, bottomPad: 70, unit: U, A, B, C, D, P, held: "D" }, show);
+
+function show(st) {
+  state = st;
+  const Q = Qof(st.A) / 1000, Dm = Dof(st.B) / 1000;
+  const J = K * Q ** 1.75 * Dm ** -4.75;
+  const u = (4 * Q) / (Math.PI * Dm * Dm);
+  let l, h;
+  if (st.held === "D") { l = Lof(st.D); h = J * l; } else { h = Hof(st.C); l = h / J; }
+  $("r-q").textContent = fmtQ(Q * 1000);
+  $("r-d").textContent = `${Math.round(Dm * 1000)} mm`;
+  $("r-l").textContent = fmtLen(l);
+  $("r-h").textContent = fmtH(h);
+  $("r-l").parentElement.classList.toggle("out", st.held === "C");
+  $("r-h").parentElement.classList.toggle("out", st.held === "D");
+  const off = J > 1 ? " The pivot point is off the top of the drawing." : J < 1e-6 ? " The pivot point is off the foot of the drawing." : "";
+  let msg = `Slope ${+(J * 1000).toPrecision(3)} m per km. The water runs at ${u < 0.1 ? `${Math.round(u * 100)} cm` : `${+u.toPrecision(2)} m`} a second.${off}`;
+  if (u > 3) msg += " That is faster than a main is run.";
+  if (st.short) msg += ` The ${st.free === "C" ? "head" : "length"} ruler runs out here; the ring stops at its end.`;
+  $("r-v").textContent = msg;
+  for (const btn of document.querySelectorAll("#presets button")) {
+    const p = JSON.parse(btn.dataset.set);
+    btn.setAttribute("aria-pressed", String(p.A === st.A && p.B === st.B));
+  }
+}
+
+const ROWS = [
+  ["20 L/s in", [["100 mm", 100], ["125 mm", 125], ["150 mm", 150], ["200 mm", 200]].map(([n, mm]) => [n, { A: qQ(20), B: qD(mm) }])],
+  ["150 mm with", [["10 L/s", 10], ["20 L/s", 20], ["40 L/s", 40]].map(([n, Ls]) => [n, { A: qQ(Ls), B: qD(150) }])],
+];
+const presets = $("presets");
+for (const [label, items] of ROWS) {
+  const row = document.createElement("p");
+  const span = document.createElement("span");
+  span.textContent = label;
+  row.appendChild(span);
+  for (const [name, set] of items) {
+    const btn = document.createElement("button");
+    btn.type = "button"; btn.textContent = name; btn.dataset.set = JSON.stringify(set);
+    btn.addEventListener("click", () => chart.set(set));
+    row.appendChild(btn);
+  }
+  presets.appendChild(row);
+}
+show(state);
+</script>
+</body>
+</html>
